@@ -1,36 +1,69 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# GUICO | Learning and Development Center
 
-## Getting Started
+Website resmi **GUICO Learning and Development Center** — pusat edukasi, pengembangan diri, eksplorasi minat bakat non-akademik, perencanaan karir, dan pendampingan kesejahteraan emosional non-klinis (*safe space*) untuk remaja, orang tua, sekolah, lembaga, dan komunitas.
 
-First, run the development server:
+## Tech Stack
+- **Frontend & Backend**: Next.js (App Router, TypeScript, Tailwind CSS v4)
+- **Database & Auth**: Supabase PostgreSQL + Row Level Security (RLS) + Supabase Auth
+- **Hosting**: Vercel (`vercel.json` dikonfigurasi untuk region `sin1` / Singapura)
+- **Validasi**: Zod
+
+## Fitur Utama Berdasarkan PRD GUICO
+1. **Profil & Nilai Utama**: *Empathetic Growth*, *Creative Expression*, *Clarity & Well-being*, *Legal & Professional Safety*, dan **Sistem Rujukan (Referral System)**.
+2. **4 Pilar Program & Layanan (`/program`)**:
+   - **01. Creative Class** (*Creative Arts Facilitator*) — 5 jalur layanan (Webinar Gratis, Workshop Berbayar, Premium All Access, MPLS FLS3N/FTBI, PMB Les Privat Seni) & 11 modul seni-sastra.
+   - **02. Development Program** (*Growth Partner / Instruktur Terlatih*) — 3 jalur layanan & 8 modul pengenalan diri, karir, dan *life skills*.
+   - **03. Growth Session** (*Growth Partner*) — Konsultasi non-klinis harian dengan 5 topik utama & persetujuan etika non-klinis.
+   - **04. Sharing Session** (*Growth Partner & Creative Arts Facilitator*) — Undangan pembicara, roadshow, dan workshop sekolah/komunitas.
+3. **Formulir Interaktif Terintegrasi Database**:
+   - `/daftar` → `POST /api/registrations`
+   - `/konsultasi` → `POST /api/consultations`
+   - `/kolaborasi` → `POST /api/invitations`
+4. **Halaman Etika & SOP Sistem Rujukan (`/etika`)**: Standar komunikasi, batas layanan non-klinis, dan 4 tahap SOP rujukan ke mitra psikolog/psikiater profesional.
+5. **Portal Admin & Fasilitator (`/admin` & `/admin/login`)**:
+   - Kelola data masuk untuk Pendaftaran Kelas, Konsultasi Growth Session, dan Undangan Sharing Session.
+   - Dilengkapi kontrol **SOP Sistem Rujukan** (`referral_flag`, `referral_status`, `referral_partner_name`) dan penugasan fasilitator.
+   - Mendukung **Mode Preview Lokal** secara otomatis bila kredensial Supabase belum diisi.
+
+---
+
+## Menjalankan Secara Lokal
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Buka [http://localhost:3000](http://localhost:3000).
+Tanpa `.env.local`, formulir dan Portal Admin otomatis menggunakan **Mode Preview Lokal** (`.guico-local-demo.json`) agar Anda dapat langsung menguji seluruh alur.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Menghubungkan ke Supabase (Produksi)
 
-## Learn More
+1. Buat project Supabase baru (disarankan region **Southeast Asia / Singapore `ap-southeast-1`**).
+2. Jalankan file migrasi dan seed secara berurutan di **SQL Editor** Supabase:
+   - `supabase/migrations/202612120001_initial_schema.sql`
+   - `supabase/seed.sql`
+3. Buat akun admin pertama di **Authentication → Users** di dashboard Supabase, lalu daftarkan UUID user tersebut ke tabel `public.admin_profiles`:
+   ```sql
+   insert into public.admin_profiles (id, full_name, role)
+   values ('<USER_UUID_DARI_AUTH_USERS>', 'Admin GUICO', 'super_admin');
+   ```
+4. Salin `.env.example` menjadi `.env.local` dan isi kredensial dari **Project Settings → API**:
+   ```env
+   NEXT_PUBLIC_SUPABASE_URL=https://<project-ref>.supabase.co
+   NEXT_PUBLIC_SUPABASE_ANON_KEY=<publishable-or-anon-key>
+   NEXT_PUBLIC_SITE_URL=http://localhost:3000
+   ```
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Deploy ke Vercel
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Push repositori ke GitHub/GitLab/Bitbucket, atau jalankan `vercel` dari root proyek.
+2. Tambahkan Environment Variables di **Vercel Project Settings → Environment Variables**:
+   - `NEXT_PUBLIC_SUPABASE_URL`
+   - `NEXT_PUBLIC_SUPABASE_ANON_KEY`
+   - `NEXT_PUBLIC_SITE_URL` (URL produksi Vercel Anda)
+3. Deploy ke produksi (`vercel --prod` atau otomatis via Git push).

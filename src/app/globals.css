@@ -1,26 +1,123 @@
 @import "tailwindcss";
 
+/* Referensi variabel tema resmi PRD Final v1.2 — Revisi Website Guico */
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-canvas: #F8FAF8;
+  --bg-subtle: #F0F4F0;
+  --bg-surface: #FFFFFF;
+  --brand-green: #1B571E;
+  --brand-green-hover: #134115;
+  --brand-green-soft: #E4EFE4;
+  --text-primary: #1A221B;
+  --text-secondary: #535E55;
+  --border-subtle: #E2E8E2;
+
+  /* Backward-compatible aliases mapped to the new Guico design tokens */
+  --bg-cream: #F8FAF8;
+  --bg-sand: #F0F4F0;
+  --bg-card: #FFFFFF;
+  --ink-primary: #1A221B;
+  --ink-secondary: #535E55;
+  --sage: #1B571E;
+  --sage-dark: #134115;
+  --sage-soft: #E4EFE4;
+  --terracotta: #1B571E;
+  --terracotta-dark: #134115;
+  --terracotta-soft: #E4EFE4;
+  --ochre: #1B571E;
+  --ochre-soft: #E4EFE4;
+  --border-warm: #E2E8E2;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-canvas: var(--bg-canvas);
+  --color-subtle: var(--bg-subtle);
+  --color-surface: var(--bg-surface);
+  --color-brand: var(--brand-green);
+  --color-brand-hover: var(--brand-green-hover);
+  --color-brand-soft: var(--brand-green-soft);
+  --color-primary-text: var(--text-primary);
+  --color-secondary-text: var(--text-secondary);
+  --color-border-subtle: var(--border-subtle);
+
+  /* Compatibility mappings so legacy admin views also adopt the clean theme */
+  --color-cream: var(--bg-canvas);
+  --color-sand: var(--bg-subtle);
+  --color-paper: var(--bg-surface);
+  --color-ink: var(--text-primary);
+  --color-ink-muted: var(--text-secondary);
+  --color-sage: var(--brand-green);
+  --color-sage-dark: var(--brand-green-hover);
+  --color-sage-soft: var(--brand-green-soft);
+  --color-terracotta: var(--brand-green);
+  --color-terracotta-dark: var(--brand-green-hover);
+  --color-terracotta-soft: var(--brand-green-soft);
+  --color-ochre: var(--brand-green);
+  --color-ochre-soft: var(--brand-green-soft);
+  --color-border-warm: var(--border-subtle);
+
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-plus-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-plus-jakarta), ui-sans-serif, system-ui, -apple-system, sans-serif;
+  letter-spacing: -0.02em;
+}
+
+::selection {
+  background-color: #E4EFE4;
+  color: #1A221B;
+}
+
+@keyframes guico-float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-7px);
+  }
+}
+
+@keyframes guico-fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-guico-float {
+  animation: guico-float 6s ease-in-out infinite;
+}
+
+.animate-guico-fade-up {
+  animation: guico-fade-up 0.65s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-guico-float,
+  .animate-guico-fade-up {
+    animation: none !important;
+  }
 }
