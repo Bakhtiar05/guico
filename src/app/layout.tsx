@@ -15,8 +15,13 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 
 export const metadata: Metadata = {
   title: {
-    default: `${BRAND_INFO.masterBrand} — ${BRAND_INFO.tagline}`,
-    template: `%s — ${BRAND_INFO.masterBrand}`,
+    default: "Guico",
+    template: "%s | Guico",
+  },
+  icons: {
+    icon: "/images/guico-favicon.jpg",
+    shortcut: "/images/guico-favicon.jpg",
+    apple: "/images/guico-favicon.jpg",
   },
   description: BRAND_INFO.aboutShort,
   keywords: [

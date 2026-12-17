@@ -8,6 +8,7 @@ import { Menu, X, CalendarCheck2 } from "lucide-react";
 
 const NAV_LINKS = [
   { href: "/", label: "Beranda" },
+  { href: "/#program-layanan", label: "Program & Layanan" },
   { href: "/tentang-kami", label: "Tentang Kami" },
   { href: "/event", label: "Event" },
   { href: "/artikel", label: "Artikel" },

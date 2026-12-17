@@ -4,7 +4,7 @@ import { MENTAL_HEALTH_THEMES } from "@/data/mockData";
 import { SharingInvitationForm } from "@/components/forms/SharingInvitationForm";
 
 export const metadata: Metadata = {
-  title: "Sharing Session — Webinar & Workshop",
+  title: "Sharing Session: Webinar & Workshop",
   description:
     "Formulir pengajuan Sharing Session (webinar dan workshop) bertema kesehatan mental untuk Remaja, Orang Tua, dan Pendidik/Guru.",
 };

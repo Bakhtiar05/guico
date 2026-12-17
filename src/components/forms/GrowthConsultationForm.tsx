@@ -144,7 +144,7 @@ export function GrowthConsultationForm() {
             <div>
               <span className="block font-medium text-[#535E55]">Jadwal Pilihan</span>
               <strong className="text-sm text-[#1A221B]">
-                {submittedBooking.date} — {submittedBooking.timeSlot}
+                {submittedBooking.date}, {submittedBooking.timeSlot}
               </strong>
             </div>
             <div>

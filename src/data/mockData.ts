@@ -95,7 +95,7 @@ export const ACTIVITY_CATEGORIES: {
   {
     code: "AKSEN",
     label: "AKSEN",
-    fullName: "Ajang Kreasi & Ekspresi Seni Edukatif",
+    fullName: "Aktifitas Seni",
   },
 ];
 
@@ -198,7 +198,7 @@ export const FOUR_PILLARS: GuicoPillar[] = [
     highlights: [
       "Pendampingan Minat Bakat (PMB) sesuai ritme belajar peserta",
       "Mentoring Persiapan Lomba Siswa (MPLS) seperti FLS3N dan FTBI",
-      "Ajang Kreasi & Ekspresi Seni Edukatif (AKSEN) sebagai penyaluran emosi positif",
+      "Aktifitas Seni (AKSEN) sebagai penyaluran emosi positif",
     ],
     ctaLabel: "Lihat Event Creative Program",
     ctaHref: "/event",
@@ -420,7 +420,7 @@ export const ABOUT_PAGE_CONTENT = {
 
 export const MOCK_EVENTS: GuicoEvent[] = [
   {
-    slug: "aksen-ekspresi-kreatif-dan-regulasi-emosi-remaja",
+    slug: "aksenekspresikreatif",
     title: "Program AKSEN: Ekspresi Seni & Sastra untuk Regulasi Emosi Remaja",
     subtitle:
       "Menyalurkan tekanan akademik dan dinamika emosi masa remaja menjadi karya kreatif yang sehat dan bermakna.",
@@ -436,7 +436,7 @@ export const MOCK_EVENTS: GuicoEvent[] = [
     speaker: "Nadia Larasati, S.Sn.",
     speakerRole: "Creative Arts Facilitator Guico",
     quotaInfo: "Kuota Terbatas 120 Peserta",
-    priceLabel: "Gratis — Sertifikat Elektronik",
+    priceLabel: "Gratis (Sertifikat Elektronik)",
     summary:
       "Sesi webinar interaktif dalam rangkaian AKSEN untuk membantu remaja dan pendidik memahami cara menyalurkan emosi harian melalui penulisan ekspresif dan karya visual.",
     description: [
@@ -450,7 +450,7 @@ export const MOCK_EVENTS: GuicoEvent[] = [
     ],
   },
   {
-    slug: "mpls-strategi-mental-juara-dan-persiapan-fls3n-ftbi",
+    slug: "mplspersiapanfls3n",
     title: "Program MPLS: Kesiapan Mental, Kepercayaan Diri & Strategi Lomba FLS3N / FTBI",
     subtitle:
       "Membangun ketenangan tampil, orisinalitas karya, dan daya tahan mental siswa menjelang kompetisi seni dan bahasa.",
@@ -483,7 +483,7 @@ export const MOCK_EVENTS: GuicoEvent[] = [
     ],
   },
   {
-    slug: "pmb-menemukan-minat-bakat-dan-arah-studi-remaja",
+    slug: "pmbminatbakat",
     title: "Program PMB: Mengenali Minat Bakat Non-Akademik & Perencanaan Masa Depan",
     subtitle:
       "Memetakan potensi unik remaja sejak dini agar selaras dengan pilihan aktivitas pengembangan diri dan rencana studi lanjut.",
@@ -499,7 +499,7 @@ export const MOCK_EVENTS: GuicoEvent[] = [
     speaker: "Dinda Maharani, M.Pd.",
     speakerRole: "Growth Partner Guico",
     quotaInfo: "Kuota 100 Peserta",
-    priceLabel: "Gratis — Terbuka Umum",
+    priceLabel: "Gratis (Terbuka Umum)",
     summary:
       "Membantu remaja dan orang tua berdialog secara sehat dalam memetakan minat bakat serta menyusun langkah pengembangan diri yang realistis.",
     description: [
@@ -513,7 +513,7 @@ export const MOCK_EVENTS: GuicoEvent[] = [
     ],
   },
   {
-    slug: "aksen-komunikasi-empatik-orang-tua-dan-kesehatan-mental-keluarga",
+    slug: "aksenparenting",
     title: "Program AKSEN Parenting: Komunikasi Empatik demi Kesehatan Mental Remaja di Rumah",
     subtitle:
       "Menciptakan iklim dialog keluarga yang hangat agar remaja merasa aman bercerita tanpa takut dihakimi.",
@@ -542,7 +542,7 @@ export const MOCK_EVENTS: GuicoEvent[] = [
     ],
   },
   {
-    slug: "pmb-kesejahteraan-emosional-dan-pencegahan-burnout-pendidik",
+    slug: "pmbpendidik",
     title: "Program PMB Pendidik: Menjaga Kesejahteraan Emosional Guru di Tengah Dinamika Kelas",
     subtitle:
       "Strategi jeda sadar, batas peran yang sehat, dan pemulihan energi bagi guru serta tenaga kependidikan.",
@@ -572,7 +572,7 @@ export const MOCK_EVENTS: GuicoEvent[] = [
     ],
   },
   {
-    slug: "mpls-pendampingan-karya-sastra-dan-tutur-inspiratif",
+    slug: "mplskaryasastra",
     title: "Program MPLS: Kurasi Karya Puisi, Cerpen & Mendongeng yang Berkarakter",
     subtitle:
       "Pendalaman teknik bercerita dan kepekaan rasa untuk memperkuat portofolio seni-sastra pelajar.",
@@ -605,7 +605,7 @@ export const MOCK_EVENTS: GuicoEvent[] = [
 
 export const MOCK_ARTICLES: GuicoArticle[] = [
   {
-    slug: "mengenal-ruang-aman-non-klinis-bagi-kesehatan-mental-remaja",
+    slug: "ruangamannonklinis",
     title: "Mengapa Remaja Membutuhkan Ruang Aman Non-Klinis Sebelum Masalah Menumpuk?",
     excerpt:
       "Memahami pentingnya pendampingan preventif harian agar remaja memiliki tempat mengurai pikiran secara sehat tanpa harus menunggu krisis.",
@@ -637,7 +637,7 @@ export const MOCK_ARTICLES: GuicoArticle[] = [
       "Merawat kesejahteraan emosional sejak dini melalui dialog yang aman adalah keterampilan hidup yang sama pentingnya dengan prestasi akademik.",
   },
   {
-    slug: "seni-mendengar-aktif-untuk-orang-tua-saat-remaja-menarik-diri",
+    slug: "senimendengaraktif",
     title: "Seni Mendengar Aktif Ketika Anak Remaja Mulai Jarang Bercerita di Rumah",
     excerpt:
       "Langkah sederhana bagi orang tua untuk membuka kembali jembatan komunikasi hangat tanpa membuat remaja merasa sedang diinterogasi.",
@@ -669,7 +669,7 @@ export const MOCK_ARTICLES: GuicoArticle[] = [
       "Koneksi emosional yang aman di rumah selalu tumbuh lebih kuat melalui telinga yang sabar dibandingkan nasihat yang terburu-buru.",
   },
   {
-    slug: "mencegah-kelelahan-emosional-guru-dalam-mendampingi-siswa",
+    slug: "kesejahteraanpendidik",
     title: "Menjaga Ruang Batin Pendidik: Strategi Mencegah Burnout di Lingkungan Sekolah",
     excerpt:
       "Bagaimana guru dapat tetap hadir secara empatik bagi siswa sekaligus merawat batas energi dan kesehatan mental dirinya sendiri.",
@@ -700,7 +700,7 @@ export const MOCK_ARTICLES: GuicoArticle[] = [
       "Pendidik yang terjaga kesejahteraan emosionalnya adalah teladan regulasi emosi terbaik yang dapat dilihat siswa setiap hari di kelas.",
   },
   {
-    slug: "menyalurkan-kecemasan-melalui-karya-seni-dan-sastra",
+    slug: "ekspresikreatif",
     title: "Menulis dan Berkarya Tanpa Beban Sempurna: Ekspresi Kreatif sebagai Jeda Pikiran",
     excerpt:
       "Mengapa proses menuangkan gagasan lewat puisi, cerita, atau sketsa mampu membantu menjernihkan benang kusut pikiran harian.",
@@ -731,7 +731,7 @@ export const MOCK_ARTICLES: GuicoArticle[] = [
       "Karya yang paling berkarakter selalu tumbuh dari ruang belajar yang menghargai kejujuran berekspresi.",
   },
   {
-    slug: "merancang-studi-lanjut-tanpa-terjebak-ikut-ikutan-teman",
+    slug: "perencanaanstudi",
     title: "Merancang Studi Lanjut & Karir Tanpa Terjebak Tren Ikut-ikutan",
     excerpt:
       "Panduan reflektif bagi pelajar SMA/SMK untuk memetakan kekuatan diri dan berdiskusi sehat mengenai pilihan masa depan.",
@@ -762,7 +762,7 @@ export const MOCK_ARTICLES: GuicoArticle[] = [
       "Kejelasan arah masa depan tidak datang dari meniru langkah orang lain, melainkan dari keberanian mengenali potensi diri secara jujur.",
   },
   {
-    slug: "mendampingi-anak-menghadapi-kompetisi-tanpa-tekanan-berlebih",
+    slug: "pendampinganlomba",
     title: "Mendampingi Siswa Menghadapi Lomba Seni & Bahasa dengan Sehat dan Gembira",
     excerpt:
       "Kiat bagi orang tua dan guru pembina agar ajang kompetisi menjadi pengalaman bertumbuh yang memperkuat mental anak.",

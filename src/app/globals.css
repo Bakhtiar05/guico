@@ -121,3 +121,31 @@ h6 {
     animation: none !important;
   }
 }
+
+/* Global desktop mouse hover & click micro-interactions */
+@media (hover: hover) and (pointer: fine) {
+  button:not(:disabled),
+  [role="button"],
+  a[href],
+  select {
+    cursor: pointer;
+    transition:
+      transform 0.2s cubic-bezier(0.16, 1, 0.3, 1),
+      box-shadow 0.2s ease,
+      background-color 0.2s ease,
+      border-color 0.2s ease,
+      color 0.2s ease;
+  }
+
+  button:not(:disabled):hover,
+  [role="button"]:hover,
+  a[href]:hover {
+    transform: translateY(-1.5px);
+  }
+
+  button:not(:disabled):active,
+  [role="button"]:active,
+  a[href]:active {
+    transform: translateY(0) scale(0.97);
+  }
+}

@@ -2,6 +2,13 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import { FOUR_PILLARS } from "@/data/mockData";
 
+const CARD_SURFACE_CLASSES: Record<string, string> = {
+  "creative-program": "bg-[#EEF5EE] border-[#1B571E]/15 hover:border-[#1B571E]/35",
+  "development-program": "bg-[#E7F1E8] border-[#1B571E]/15 hover:border-[#1B571E]/35",
+  "growth-session-pillar": "bg-[#F1F7F1] border-[#1B571E]/15 hover:border-[#1B571E]/35",
+  "sharing-session": "bg-[#E4EFE4] border-[#1B571E]/15 hover:border-[#1B571E]/35",
+};
+
 /**
  * Komponen 4 Program Utama Guico — Tanpa nomor urut dan tanpa daftar poin
  */
@@ -11,7 +18,10 @@ export function ProgramShowcase() {
       {FOUR_PILLARS.map((pillar) => (
         <article
           key={pillar.id}
-          className="flex flex-col justify-between rounded-2xl border border-[#E2E8E2] bg-white p-7 shadow-xs transition-all hover:border-[#1B571E]/35 hover:shadow-sm"
+          className={`flex flex-col justify-between rounded-2xl border p-7 shadow-xs transition-all hover:shadow-sm ${
+            CARD_SURFACE_CLASSES[pillar.id] ??
+            "bg-[#EEF5EE] border-[#1B571E]/15 hover:border-[#1B571E]/35"
+          }`}
         >
           <div className="space-y-4">
             <div className="space-y-2">
@@ -20,9 +30,6 @@ export function ProgramShowcase() {
               </h3>
               <p className="text-sm font-medium text-[#1B571E]">
                 {pillar.tagline}
-              </p>
-              <p className="text-sm leading-relaxed text-[#535E55]">
-                {pillar.description}
               </p>
             </div>
           </div>

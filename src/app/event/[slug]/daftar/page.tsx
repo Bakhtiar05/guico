@@ -23,7 +23,7 @@ export async function generateMetadata({
     return { title: "Pendaftaran Tidak Ditemukan" };
   }
   return {
-    title: `Daftar — ${event.title}`,
+    title: `Daftar ${event.title}`,
     description: `Formulir pendaftaran khusus untuk ${event.title}.`,
   };
 }

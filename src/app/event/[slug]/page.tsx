@@ -207,7 +207,7 @@ async function EventDetailContent({
               <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center">
                 <div className="space-y-1">
                   <p className="text-xs font-semibold text-[#1B571E]">
-                    {event.quotaInfo} — {event.priceLabel}
+                    {event.quotaInfo} ({event.priceLabel})
                   </p>
                   <h2 className="text-lg font-bold text-[#1A221B]">
                     Tertarik Mengikuti Program {event.activityCategory} Ini?

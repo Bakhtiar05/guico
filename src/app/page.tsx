@@ -151,10 +151,21 @@ export default function HomePage() {
                 Siap Mengasah Bakat,{" "}
                 <span className="relative inline-block text-[#1B571E]">
                   Merancang Masa Depan,
-                  <span
+                  <svg
                     aria-hidden="true"
-                    className="absolute right-0 -bottom-1 left-0 h-1 rounded-full bg-[#1B571E]/25"
-                  />
+                    viewBox="0 0 300 14"
+                    preserveAspectRatio="none"
+                    className="pointer-events-none absolute -bottom-1.5 left-0 h-3 w-full"
+                  >
+                    <path
+                      d="M 2 8 Q 75 2, 150 8 T 298 8"
+                      fill="none"
+                      stroke="#1B571E"
+                      strokeOpacity="0.35"
+                      strokeWidth="3.5"
+                      strokeLinecap="round"
+                    />
+                  </svg>
                 </span>{" "}
                 atau Berkolaborasi dengan Kami?
               </h1>
@@ -181,34 +192,6 @@ export default function HomePage() {
                 <CalendarCheck2 className="h-4 w-4 text-[#1B571E]" />
                 Booking Konsultasi
               </Link>
-            </div>
-
-            {/* Mobile 4 Floating Cards */}
-            <div className="grid grid-cols-2 gap-2.5 pt-2 sm:mx-auto sm:max-w-md lg:hidden">
-              <div className="flex items-center justify-center gap-2 rounded-xl bg-white/85 px-3 py-2.5 shadow-[0_6px_18px_rgba(27,87,30,0.06)] ring-1 ring-[#1B571E]/10 backdrop-blur-sm">
-                <Sparkles className="h-3.5 w-3.5 text-[#1B571E]" />
-                <span className="text-xs font-bold text-[#1A221B]">
-                  Yuk Berkarya
-                </span>
-              </div>
-              <div className="flex items-center justify-center gap-2 rounded-xl bg-white/85 px-3 py-2.5 shadow-[0_6px_18px_rgba(27,87,30,0.06)] ring-1 ring-[#1B571E]/10 backdrop-blur-sm">
-                <HeartHandshake className="h-3.5 w-3.5 text-[#1B571E]" />
-                <span className="text-xs font-bold text-[#1A221B]">
-                  Ruang Aman
-                </span>
-              </div>
-              <div className="flex items-center justify-center gap-2 rounded-xl bg-white/85 px-3 py-2.5 shadow-[0_6px_18px_rgba(27,87,30,0.06)] ring-1 ring-[#1B571E]/10 backdrop-blur-sm">
-                <Palette className="h-3.5 w-3.5 text-[#1B571E]" />
-                <span className="text-xs font-bold text-[#1A221B]">
-                  Tumbuh Bersama
-                </span>
-              </div>
-              <div className="flex items-center justify-center gap-2 rounded-xl bg-white/85 px-3 py-2.5 shadow-[0_6px_18px_rgba(27,87,30,0.06)] ring-1 ring-[#1B571E]/10 backdrop-blur-sm">
-                <CalendarCheck2 className="h-3.5 w-3.5 text-[#1B571E]" />
-                <span className="text-xs font-bold text-[#1A221B]">
-                  Cerita Yuk
-                </span>
-              </div>
             </div>
           </div>
 
@@ -334,7 +317,7 @@ export default function HomePage() {
                 <Link
                   key={ev.slug}
                   href={`/event/${ev.slug}`}
-                  className="group flex flex-col justify-between rounded-2xl border border-[#E2E8E2] bg-white p-6 shadow-xs transition-all hover:border-[#1B571E]/40 hover:shadow-sm"
+                  className="group flex flex-col justify-between rounded-2xl border border-[#1B571E]/15 bg-[#F3F8F3] p-6 shadow-xs transition-all hover:border-[#1B571E]/40 hover:bg-[#EAF3EA] hover:shadow-sm"
                 >
                   <div className="space-y-3">
                     <div className="flex flex-wrap items-center gap-1.5">
@@ -388,7 +371,7 @@ export default function HomePage() {
           </div>
 
           {/* BLOK 1 TERPISAH: Growth Partner (Primary Hierarchy) */}
-          <div className="rounded-3xl border-2 border-[#1B571E]/30 bg-white p-7 shadow-xs sm:p-10">
+          <div className="rounded-3xl border-2 border-[#1B571E]/25 bg-gradient-to-br from-[#EAF3EA] via-[#F2F8F2] to-[#E4EFE4] p-7 shadow-xs sm:p-10">
             <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
               <div className="space-y-4 lg:col-span-7">
                 <h3 className="text-2xl font-bold tracking-tight text-[#1A221B] sm:text-3xl">
@@ -412,7 +395,7 @@ export default function HomePage() {
                 </div>
               </div>
 
-              <div className="space-y-5 rounded-2xl border border-[#E2E8E2] bg-[#F8FAF8] p-6 lg:col-span-5">
+              <div className="space-y-5 rounded-2xl border border-[#1B571E]/15 bg-white/75 p-6 backdrop-blur-xs lg:col-span-5">
                 <p className="text-xs font-semibold tracking-wider text-[#1B571E] uppercase">
                   Fokus Pendampingan Growth Partner
                 </p>
@@ -439,7 +422,7 @@ export default function HomePage() {
           </div>
 
           {/* BLOK 2 TERPISAH: Creative Arts Facilitator */}
-          <div className="rounded-3xl border border-[#E2E8E2] bg-white p-7 shadow-xs sm:p-10">
+          <div className="rounded-3xl border border-[#1B571E]/20 bg-gradient-to-br from-[#F2F7F2] to-[#E8F2E8] p-7 shadow-xs sm:p-10">
             <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
               <div className="space-y-4 lg:col-span-7">
                 <h3 className="text-2xl font-bold tracking-tight text-[#1A221B] sm:text-3xl">
@@ -463,7 +446,7 @@ export default function HomePage() {
                 </div>
               </div>
 
-              <div className="space-y-5 rounded-2xl border border-[#E2E8E2] bg-[#F8FAF8] p-6 lg:col-span-5">
+              <div className="space-y-5 rounded-2xl border border-[#1B571E]/15 bg-white/75 p-6 backdrop-blur-xs lg:col-span-5">
                 <p className="text-xs font-semibold tracking-wider text-[#1A221B] uppercase">
                   Fokus Fasilitasi Kreatif
                 </p>
@@ -514,7 +497,7 @@ export default function HomePage() {
               <Link
                 key={article.slug}
                 href={`/artikel/${article.slug}`}
-                className="group flex flex-col justify-between rounded-2xl border border-[#E2E8E2] bg-white p-6 shadow-xs transition-all hover:border-[#1B571E]/40 hover:shadow-sm"
+                className="group flex flex-col justify-between rounded-2xl border border-[#1B571E]/15 bg-[#EFF6EF] p-6 shadow-xs transition-all hover:border-[#1B571E]/40 hover:bg-[#E7F1E8] hover:shadow-sm"
               >
                 <div className="space-y-3">
                   <div className="flex flex-wrap items-center gap-2">

@@ -255,7 +255,7 @@ export function SharingInvitationForm() {
               >
                 {ACTIVITY_CATEGORIES.map((cat) => (
                   <option key={cat.code} value={cat.code}>
-                    {cat.label} — {cat.fullName}
+                    {cat.label}: {cat.fullName}
                   </option>
                 ))}
               </select>
