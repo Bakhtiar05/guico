@@ -81,7 +81,7 @@ export function SharingInvitationForm() {
     <div className="rounded-2xl border border-[#E2E8E2] bg-white p-6 shadow-xs sm:p-8">
       <div className="mb-6 flex flex-wrap items-start justify-between gap-3 border-b border-[#E2E8E2] pb-5">
         <div className="space-y-1">
-          <span className="inline-block rounded-full bg-[#FCE7F3] px-3 py-1 text-xs font-semibold text-[#DB2777]">
+          <span className="inline-block rounded-full bg-[#E4EFE4] px-3 py-1 text-xs font-semibold text-[#1B571E]">
             Program Sharing Session • Webinar &amp; Workshop
           </span>
           <h3 className="text-xl font-bold tracking-tight text-[#1A221B] sm:text-2xl">
@@ -97,11 +97,11 @@ export function SharingInvitationForm() {
       {submittedPayload ? (
         <div
           role="status"
-          className="space-y-5 rounded-2xl border border-[#DB2777]/25 bg-[#F8FAF8] p-6"
+          className="space-y-5 rounded-2xl border border-[#1B571E]/25 bg-[#F8FAF8] p-6"
         >
           <div className="flex items-start justify-between gap-3">
             <div className="flex items-center gap-3">
-              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#DB2777] text-white">
+              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#1B571E] text-white">
                 <CheckCircle2 className="h-6 w-6" />
               </div>
               <div>
@@ -117,7 +117,7 @@ export function SharingInvitationForm() {
               type="button"
               onClick={handleReset}
               aria-label="Tutup konfirmasi"
-              className="rounded-lg p-1.5 text-[#535E55] hover:bg-[#FCE7F3] hover:text-[#DB2777]"
+              className="rounded-lg p-1.5 text-[#535E55] hover:bg-[#E4EFE4] hover:text-[#1B571E]"
             >
               <X className="h-4 w-4" />
             </button>
@@ -138,13 +138,13 @@ export function SharingInvitationForm() {
             </div>
             <div>
               <span className="block font-medium">Kategori Kegiatan</span>
-              <strong className="text-sm text-[#DB2777]">
+              <strong className="text-sm text-[#1B571E]">
                 {submittedPayload.activityCategory}
               </strong>
             </div>
             <div>
               <span className="block font-medium">Kategori Peserta</span>
-              <strong className="text-sm text-[#DB2777]">
+              <strong className="text-sm text-[#1B571E]">
                 {submittedPayload.participantCategory}
               </strong>
             </div>
@@ -159,7 +159,7 @@ export function SharingInvitationForm() {
           <button
             type="button"
             onClick={handleReset}
-            className="inline-flex items-center justify-center rounded-xl bg-[#DB2777] px-5 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-[#BE185D]"
+            className="inline-flex items-center justify-center rounded-xl bg-[#1B571E] px-5 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-[#134115]"
           >
             Kirim Pengajuan Lainnya
           </button>
@@ -172,7 +172,7 @@ export function SharingInvitationForm() {
                 htmlFor="f2_name"
                 className="block text-xs font-semibold text-[#1A221B]"
               >
-                Nama Lengkap / PIC <span className="text-[#DB2777]">*</span>
+                Nama Lengkap / PIC <span className="text-[#1B571E]">*</span>
               </label>
               <input
                 id="f2_name"
@@ -181,7 +181,7 @@ export function SharingInvitationForm() {
                 value={applicantName}
                 onChange={(e) => setApplicantName(e.target.value)}
                 placeholder="Nama lengkap Anda"
-                className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] placeholder:text-[#535E55]/60 focus:border-[#DB2777] focus:ring-2 focus:ring-[#DB2777]/15 focus:outline-none"
+                className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] placeholder:text-[#535E55]/60 focus:border-[#1B571E] focus:ring-2 focus:ring-[#1B571E]/15 focus:outline-none"
               />
             </div>
 
@@ -198,7 +198,7 @@ export function SharingInvitationForm() {
                 value={institution}
                 onChange={(e) => setInstitution(e.target.value)}
                 placeholder="Contoh: SMAN 1 Bandung / Komunitas Orang Tua"
-                className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] placeholder:text-[#535E55]/60 focus:border-[#DB2777] focus:ring-2 focus:ring-[#DB2777]/15 focus:outline-none"
+                className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] placeholder:text-[#535E55]/60 focus:border-[#1B571E] focus:ring-2 focus:ring-[#1B571E]/15 focus:outline-none"
               />
             </div>
 
@@ -207,7 +207,7 @@ export function SharingInvitationForm() {
                 htmlFor="f2_email"
                 className="block text-xs font-semibold text-[#1A221B]"
               >
-                Email <span className="text-[#DB2777]">*</span>
+                Email <span className="text-[#1B571E]">*</span>
               </label>
               <input
                 id="f2_email"
@@ -216,7 +216,7 @@ export function SharingInvitationForm() {
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="nama@email.com"
-                className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] placeholder:text-[#535E55]/60 focus:border-[#DB2777] focus:ring-2 focus:ring-[#DB2777]/15 focus:outline-none"
+                className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] placeholder:text-[#535E55]/60 focus:border-[#1B571E] focus:ring-2 focus:ring-[#1B571E]/15 focus:outline-none"
               />
             </div>
 
@@ -225,7 +225,7 @@ export function SharingInvitationForm() {
                 htmlFor="f2_wa"
                 className="block text-xs font-semibold text-[#1A221B]"
               >
-                Nomor WhatsApp <span className="text-[#DB2777]">*</span>
+                Nomor WhatsApp <span className="text-[#1B571E]">*</span>
               </label>
               <input
                 id="f2_wa"
@@ -234,7 +234,7 @@ export function SharingInvitationForm() {
                 value={whatsapp}
                 onChange={(e) => setWhatsapp(e.target.value)}
                 placeholder="08xxxxxxxxxx"
-                className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] placeholder:text-[#535E55]/60 focus:border-[#DB2777] focus:ring-2 focus:ring-[#DB2777]/15 focus:outline-none"
+                className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] placeholder:text-[#535E55]/60 focus:border-[#1B571E] focus:ring-2 focus:ring-[#1B571E]/15 focus:outline-none"
               />
             </div>
 
@@ -243,7 +243,7 @@ export function SharingInvitationForm() {
                 htmlFor="f2_activity_cat"
                 className="block text-xs font-semibold text-[#1A221B]"
               >
-                Kategori Kegiatan <span className="text-[#DB2777]">*</span>
+                Kategori Kegiatan <span className="text-[#1B571E]">*</span>
               </label>
               <select
                 id="f2_activity_cat"
@@ -251,7 +251,7 @@ export function SharingInvitationForm() {
                 onChange={(e) =>
                   setActivityCategory(e.target.value as ActivityCategory)
                 }
-                className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] focus:border-[#DB2777] focus:ring-2 focus:ring-[#DB2777]/15 focus:outline-none"
+                className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] focus:border-[#1B571E] focus:ring-2 focus:ring-[#1B571E]/15 focus:outline-none"
               >
                 {ACTIVITY_CATEGORIES.map((cat) => (
                   <option key={cat.code} value={cat.code}>
@@ -266,7 +266,7 @@ export function SharingInvitationForm() {
                 htmlFor="f2_participant_cat"
                 className="block text-xs font-semibold text-[#1A221B]"
               >
-                Kategori Peserta <span className="text-[#DB2777]">*</span>
+                Kategori Peserta <span className="text-[#1B571E]">*</span>
               </label>
               <select
                 id="f2_participant_cat"
@@ -274,7 +274,7 @@ export function SharingInvitationForm() {
                 onChange={(e) =>
                   setParticipantCategory(e.target.value as ParticipantCategory)
                 }
-                className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] focus:border-[#DB2777] focus:ring-2 focus:ring-[#DB2777]/15 focus:outline-none"
+                className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] focus:border-[#1B571E] focus:ring-2 focus:ring-[#1B571E]/15 focus:outline-none"
               >
                 {PARTICIPANT_CATEGORIES.map((cat) => (
                   <option key={cat} value={cat}>
@@ -291,13 +291,13 @@ export function SharingInvitationForm() {
               htmlFor="f2_theme"
               className="block text-xs font-semibold text-[#1A221B]"
             >
-              Tema <span className="text-[#DB2777]">*</span>
+              Tema <span className="text-[#1B571E]">*</span>
             </label>
             <select
               id="f2_theme"
               value={theme}
               onChange={(e) => setTheme(e.target.value)}
-              className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] focus:border-[#DB2777] focus:ring-2 focus:ring-[#DB2777]/15 focus:outline-none"
+              className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] focus:border-[#1B571E] focus:ring-2 focus:ring-[#1B571E]/15 focus:outline-none"
             >
               {MENTAL_HEALTH_THEMES.map((item) => (
                 <option key={item} value={item}>
@@ -313,7 +313,7 @@ export function SharingInvitationForm() {
               className="block text-xs font-semibold text-[#1A221B]"
             >
               Rincian Kebutuhan Layanan / Kolaborasi{" "}
-              <span className="text-[#DB2777]">*</span>
+              <span className="text-[#1B571E]">*</span>
             </label>
             <textarea
               id="f2_brief"
@@ -322,7 +322,7 @@ export function SharingInvitationForm() {
               value={brief}
               onChange={(e) => setBrief(e.target.value)}
               placeholder="Jelaskan kebutuhan pendampingan harian, minat bakat, atau rencana sesi edukasi kesehatan mental..."
-              className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] placeholder:text-[#535E55]/60 focus:border-[#DB2777] focus:ring-2 focus:ring-[#DB2777]/15 focus:outline-none"
+              className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] placeholder:text-[#535E55]/60 focus:border-[#1B571E] focus:ring-2 focus:ring-[#1B571E]/15 focus:outline-none"
             />
           </div>
 
@@ -334,7 +334,7 @@ export function SharingInvitationForm() {
                 checked={consentAccepted}
                 onChange={(e) => setConsentAccepted(e.target.checked)}
                 required
-                className="mt-0.5 h-4 w-4 rounded border-[#E2E8E2] accent-[#DB2777]"
+                className="mt-0.5 h-4 w-4 rounded border-[#E2E8E2] accent-[#1B571E]"
               />
               <span className="text-xs leading-relaxed text-[#535E55]">
                 {CONSENT_TEXT_VERBATIM}
@@ -354,7 +354,7 @@ export function SharingInvitationForm() {
 
           <button
             type="submit"
-            className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#DB2777] px-6 py-3.5 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-[#BE185D]"
+            className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#1B571E] px-6 py-3.5 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-[#134115]"
           >
             <Send className="h-4 w-4" />
             Kirim Pengajuan Sharing Session

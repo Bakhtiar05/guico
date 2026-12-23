@@ -46,7 +46,7 @@ async function EventRegisterContent({
         <div className="mb-8 flex flex-wrap items-center justify-between gap-3">
           <Link
             href={`/event/${event.slug}`}
-            className="inline-flex items-center gap-2 rounded-full border border-[#E2E8E2] bg-white px-4 py-2 text-xs font-semibold text-[#1A221B] transition-colors hover:border-[#DB2777]/40 hover:text-[#DB2777]"
+            className="inline-flex items-center gap-2 rounded-full border border-[#E2E8E2] bg-white px-4 py-2 text-xs font-semibold text-[#1A221B] transition-colors hover:border-[#1B571E]/40 hover:text-[#1B571E]"
           >
             <ArrowLeft className="h-3.5 w-3.5" />
             Kembali ke Detail Program
@@ -57,7 +57,7 @@ async function EventRegisterContent({
           {/* Left Concise Program Summary */}
           <aside className="space-y-5 rounded-2xl border border-[#E2E8E2] bg-white p-6 shadow-xs lg:col-span-5">
             <div className="flex flex-wrap items-center gap-2">
-              <span className="rounded-full bg-[#FCE7F3] px-3 py-1 text-xs font-bold text-[#DB2777]">
+              <span className="rounded-full bg-[#E4EFE4] px-3 py-1 text-xs font-bold text-[#1B571E]">
                 {event.activityCategory}
               </span>
               <span className="rounded-full bg-[#F0F4F0] px-3 py-1 text-xs font-semibold text-[#1A221B]">
@@ -76,21 +76,21 @@ async function EventRegisterContent({
 
             <div className="space-y-3 border-t border-[#E2E8E2] pt-4 text-xs text-[#535E55]">
               <div className="flex items-center gap-2.5">
-                <Calendar className="h-4 w-4 shrink-0 text-[#DB2777]" />
+                <Calendar className="h-4 w-4 shrink-0 text-[#1B571E]" />
                 <span className="font-medium text-[#1A221B]">{event.date}</span>
               </div>
               <div className="flex items-center gap-2.5">
-                <Clock className="h-4 w-4 shrink-0 text-[#DB2777]" />
+                <Clock className="h-4 w-4 shrink-0 text-[#1B571E]" />
                 <span className="font-medium text-[#1A221B]">{event.time}</span>
               </div>
               <div className="flex items-center gap-2.5">
-                <MapPin className="h-4 w-4 shrink-0 text-[#DB2777]" />
+                <MapPin className="h-4 w-4 shrink-0 text-[#1B571E]" />
                 <span className="font-medium text-[#1A221B]">
                   {event.platform}
                 </span>
               </div>
               <div className="flex items-center gap-2.5">
-                <UserCheck className="h-4 w-4 shrink-0 text-[#DB2777]" />
+                <UserCheck className="h-4 w-4 shrink-0 text-[#1B571E]" />
                 <span className="font-medium text-[#1A221B]">
                   {event.speaker}
                 </span>

@@ -10,7 +10,7 @@ export function Footer() {
         {/* Brand Column */}
         <div className="space-y-4 md:col-span-5">
           <div className="flex items-center gap-3">
-            <div className="relative h-10 w-10 shrink-0 overflow-hidden rounded-xl border border-white/15 bg-[#DB2777]">
+            <div className="relative h-10 w-10 shrink-0 overflow-hidden rounded-xl border border-white/15 bg-[#1B571E]">
               <Image
                 src="/images/guico-logo-mark.jpg"
                 alt="Logo Guico"
@@ -23,7 +23,7 @@ export function Footer() {
               <span className="block text-xl font-bold tracking-tight text-white">
                 {BRAND_INFO.masterBrand}
               </span>
-              <span className="block text-xs font-medium text-[#FBCFE8]">
+              <span className="block text-xs font-medium text-[#CFE3CF]">
                 {BRAND_INFO.tagline}
               </span>
             </div>
@@ -36,7 +36,7 @@ export function Footer() {
           <div className="pt-1">
             <Link
               href="/konsultasi"
-              className="inline-flex items-center gap-2 rounded-full bg-[#DB2777] px-5 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-[#BE185D]"
+              className="inline-flex items-center gap-2 rounded-full bg-[#1B571E] px-5 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-[#134115]"
             >
               Booking Konsultasi
               <ArrowUpRight className="h-3.5 w-3.5" />

@@ -12,7 +12,7 @@ export default function EventListPage() {
     <div className="bg-[#F8FAF8] py-14 sm:py-20">
       <div className="mx-auto max-w-7xl space-y-10 px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl space-y-3">
-          <p className="inline-block rounded-full bg-[#FCE7F3] px-3.5 py-1 text-xs font-semibold text-[#DB2777]">
+          <p className="inline-block rounded-full bg-[#E4EFE4] px-3.5 py-1 text-xs font-semibold text-[#1B571E]">
             Agenda Edukasi &amp; Pengembangan Diri
           </p>
           <h1 className="text-3xl font-bold tracking-tight text-[#1A221B] sm:text-5xl">

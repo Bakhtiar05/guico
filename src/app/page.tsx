@@ -56,7 +56,7 @@ export default function HomePage() {
           className="pointer-events-none absolute inset-0 z-0 select-none"
           style={{
             backgroundImage:
-              "radial-gradient(rgba(219,39,119, 0.14) 1px, transparent 1px)",
+              "radial-gradient(rgba(27, 87, 30, 0.14) 1px, transparent 1px)",
             backgroundSize: "24px 24px",
             maskImage:
               "radial-gradient(ellipse 75% 65% at 50% 40%, black 35%, transparent 100%)",
@@ -66,7 +66,7 @@ export default function HomePage() {
         />
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute top-0 left-1/2 z-0 h-[420px] w-[760px] -translate-x-1/2 select-none rounded-full bg-[radial-gradient(ellipse_at_center,rgba(219,39,119,0.08)_0%,transparent_70%)] blur-2xl"
+          className="pointer-events-none absolute top-0 left-1/2 z-0 h-[420px] w-[760px] -translate-x-1/2 select-none rounded-full bg-[radial-gradient(ellipse_at_center,rgba(27,87,30,0.08)_0%,transparent_70%)] blur-2xl"
         />
 
         <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
@@ -77,9 +77,9 @@ export default function HomePage() {
               className="animate-guico-float absolute top-4 left-8 xl:left-24"
               style={{ animationDelay: "0s" }}
             >
-              <div className="-rotate-6 rounded-2xl bg-white/80 px-4 py-2.5 shadow-[0_8px_24px_rgba(219,39,119,0.08)] ring-1 ring-[#DB2777]/10 backdrop-blur-md">
+              <div className="-rotate-6 rounded-2xl bg-white/80 px-4 py-2.5 shadow-[0_8px_24px_rgba(27,87,30,0.08)] ring-1 ring-[#1B571E]/10 backdrop-blur-md">
                 <div className="flex items-center gap-2">
-                  <span className="flex h-7 w-7 items-center justify-center rounded-xl bg-[#FCE7F3] text-[#DB2777]">
+                  <span className="flex h-7 w-7 items-center justify-center rounded-xl bg-[#E4EFE4] text-[#1B571E]">
                     <Sparkles className="h-4 w-4" />
                   </span>
                   <span className="text-xs font-bold text-[#1A221B]">
@@ -94,9 +94,9 @@ export default function HomePage() {
               className="animate-guico-float absolute top-40 left-12 xl:left-28"
               style={{ animationDelay: "1.4s" }}
             >
-              <div className="rotate-3 rounded-2xl bg-white/80 px-4 py-2.5 shadow-[0_8px_24px_rgba(219,39,119,0.08)] ring-1 ring-[#DB2777]/10 backdrop-blur-md">
+              <div className="rotate-3 rounded-2xl bg-white/80 px-4 py-2.5 shadow-[0_8px_24px_rgba(27,87,30,0.08)] ring-1 ring-[#1B571E]/10 backdrop-blur-md">
                 <div className="flex items-center gap-2">
-                  <span className="flex h-7 w-7 items-center justify-center rounded-xl bg-[#FCE7F3] text-[#DB2777]">
+                  <span className="flex h-7 w-7 items-center justify-center rounded-xl bg-[#E4EFE4] text-[#1B571E]">
                     <HeartHandshake className="h-4 w-4" />
                   </span>
                   <span className="text-xs font-bold text-[#1A221B]">
@@ -111,9 +111,9 @@ export default function HomePage() {
               className="animate-guico-float absolute top-6 right-8 xl:right-24"
               style={{ animationDelay: "0.7s" }}
             >
-              <div className="rotate-6 rounded-2xl bg-white/80 px-4 py-2.5 shadow-[0_8px_24px_rgba(219,39,119,0.08)] ring-1 ring-[#DB2777]/10 backdrop-blur-md">
+              <div className="rotate-6 rounded-2xl bg-white/80 px-4 py-2.5 shadow-[0_8px_24px_rgba(27,87,30,0.08)] ring-1 ring-[#1B571E]/10 backdrop-blur-md">
                 <div className="flex items-center gap-2">
-                  <span className="flex h-7 w-7 items-center justify-center rounded-xl bg-[#FCE7F3] text-[#DB2777]">
+                  <span className="flex h-7 w-7 items-center justify-center rounded-xl bg-[#E4EFE4] text-[#1B571E]">
                     <Palette className="h-4 w-4" />
                   </span>
                   <span className="text-xs font-bold text-[#1A221B]">
@@ -128,9 +128,9 @@ export default function HomePage() {
               className="animate-guico-float absolute top-40 right-12 xl:right-28"
               style={{ animationDelay: "2.1s" }}
             >
-              <div className="-rotate-3 rounded-2xl bg-white/80 px-4 py-2.5 shadow-[0_8px_24px_rgba(219,39,119,0.08)] ring-1 ring-[#DB2777]/10 backdrop-blur-md">
+              <div className="-rotate-3 rounded-2xl bg-white/80 px-4 py-2.5 shadow-[0_8px_24px_rgba(27,87,30,0.08)] ring-1 ring-[#1B571E]/10 backdrop-blur-md">
                 <div className="flex items-center gap-2">
-                  <span className="flex h-7 w-7 items-center justify-center rounded-xl bg-[#FCE7F3] text-[#DB2777]">
+                  <span className="flex h-7 w-7 items-center justify-center rounded-xl bg-[#E4EFE4] text-[#1B571E]">
                     <CalendarCheck2 className="h-4 w-4" />
                   </span>
                   <span className="text-xs font-bold text-[#1A221B]">
@@ -149,7 +149,7 @@ export default function HomePage() {
             >
               <h1 className="text-3xl leading-[1.15] font-bold tracking-tight text-[#1A221B] sm:text-5xl">
                 Siap Mengasah Bakat,{" "}
-                <span className="relative inline-block text-[#DB2777]">
+                <span className="relative inline-block text-[#1B571E]">
                   Merancang Masa Depan,
                   <svg
                     aria-hidden="true"
@@ -160,7 +160,7 @@ export default function HomePage() {
                     <path
                       d="M 2 8 Q 75 2, 150 8 T 298 8"
                       fill="none"
-                      stroke="#DB2777"
+                      stroke="#1B571E"
                       strokeOpacity="0.35"
                       strokeWidth="3.5"
                       strokeLinecap="round"
@@ -180,7 +180,7 @@ export default function HomePage() {
             >
               <Link
                 href="/#program-layanan"
-                className="inline-flex items-center gap-2 rounded-full bg-[#DB2777] px-7 py-3.5 text-sm font-semibold text-white shadow-[0_10px_25px_-5px_rgba(219,39,119,0.35)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#BE185D] hover:shadow-[0_14px_30px_-5px_rgba(219,39,119,0.42)]"
+                className="inline-flex items-center gap-2 rounded-full bg-[#1B571E] px-7 py-3.5 text-sm font-semibold text-white shadow-[0_10px_25px_-5px_rgba(27,87,30,0.35)] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#134115] hover:shadow-[0_14px_30px_-5px_rgba(27,87,30,0.42)]"
               >
                 Daftar Program Sekarang
                 <ArrowRight className="h-4 w-4" />
@@ -209,7 +209,7 @@ export default function HomePage() {
                 <path
                   d="M 0 110 C 260 10, 520 330, 860 150 C 1100 25, 1290 220, 1440 95"
                   fill="none"
-                  stroke="#DB2777"
+                  stroke="#1B571E"
                   strokeOpacity="0.28"
                   strokeWidth="6"
                   strokeLinecap="round"
@@ -217,7 +217,7 @@ export default function HomePage() {
                 <path
                   d="M 0 245 C 320 350, 640 35, 980 225 C 1190 340, 1330 140, 1440 245"
                   fill="none"
-                  stroke="#DB2777"
+                  stroke="#1B571E"
                   strokeOpacity="0.38"
                   strokeWidth="5"
                   strokeLinecap="round"
@@ -232,10 +232,10 @@ export default function HomePage() {
               {HERO_ACTIVITIES.map((activity, idx) => (
                 <div
                   key={activity.title}
-                  className={`group relative aspect-[4/3] w-[80%] shrink-0 snap-center overflow-hidden rounded-3xl bg-gradient-to-br from-[#FCE7F3] to-[#FBCFE8] transition-all duration-500 ease-out sm:w-[60%] md:aspect-auto md:h-[240px] md:w-auto md:flex-1 md:hover:flex-[1.35] lg:h-[260px] ${
+                  className={`group relative aspect-[4/3] w-[80%] shrink-0 snap-center overflow-hidden rounded-3xl bg-gradient-to-br from-[#E4EFE4] to-[#D4E3D4] transition-all duration-500 ease-out sm:w-[60%] md:aspect-auto md:h-[240px] md:w-auto md:flex-1 md:hover:flex-[1.35] lg:h-[260px] ${
                     idx === 1
-                      ? "shadow-[0_18px_42px_rgba(219,39,119,0.12)] ring-1 ring-[#DB2777]/20 md:-translate-y-2"
-                      : "shadow-[0_14px_38px_rgba(219,39,119,0.08)] ring-1 ring-[#DB2777]/10"
+                      ? "shadow-[0_18px_42px_rgba(27,87,30,0.12)] ring-1 ring-[#1B571E]/20 md:-translate-y-2"
+                      : "shadow-[0_14px_38px_rgba(27,87,30,0.08)] ring-1 ring-[#1B571E]/10"
                   }`}
                 >
                   <Image
@@ -298,7 +298,7 @@ export default function HomePage() {
               </div>
               <Link
                 href="/event"
-                className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#DB2777] hover:text-[#BE185D]"
+                className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#1B571E] hover:text-[#134115]"
               >
                 Lihat Semua Program
                 <ArrowRight className="h-4 w-4" />
@@ -310,11 +310,11 @@ export default function HomePage() {
                 <Link
                   key={ev.slug}
                   href={`/event/${ev.slug}`}
-                  className="group flex flex-col justify-between rounded-2xl border border-[#DB2777]/15 bg-[#FDF2F8] p-6 shadow-xs transition-all hover:border-[#DB2777]/40 hover:bg-[#FCE7F3] hover:shadow-sm"
+                  className="group flex flex-col justify-between rounded-2xl border border-[#1B571E]/15 bg-[#F3F8F3] p-6 shadow-xs transition-all hover:border-[#1B571E]/40 hover:bg-[#EAF3EA] hover:shadow-sm"
                 >
                   <div className="space-y-3">
                     <div className="flex flex-wrap items-center gap-1.5">
-                      <span className="rounded-full bg-[#FCE7F3] px-2.5 py-0.5 text-xs font-semibold text-[#DB2777]">
+                      <span className="rounded-full bg-[#E4EFE4] px-2.5 py-0.5 text-xs font-semibold text-[#1B571E]">
                         {ev.activityCategory}
                       </span>
                       <span className="rounded-full bg-[#F0F4F0] px-2.5 py-0.5 text-xs font-medium text-[#535E55]">
@@ -322,7 +322,7 @@ export default function HomePage() {
                       </span>
                     </div>
 
-                    <h4 className="text-base font-bold leading-snug text-[#1A221B] transition-colors group-hover:text-[#DB2777]">
+                    <h4 className="text-base font-bold leading-snug text-[#1A221B] transition-colors group-hover:text-[#1B571E]">
                       {ev.title}
                     </h4>
 
@@ -333,14 +333,14 @@ export default function HomePage() {
 
                   <div className="mt-5 space-y-3 border-t border-[#E2E8E2] pt-4">
                     <div className="flex items-center gap-2 text-xs text-[#535E55]">
-                      <Calendar className="h-3.5 w-3.5 text-[#DB2777]" />
+                      <Calendar className="h-3.5 w-3.5 text-[#1B571E]" />
                       <span>{ev.date}</span>
                     </div>
                     <div className="flex flex-wrap gap-1.5">
                       {ev.participantCategories.map((p) => (
                         <span
                           key={p}
-                          className="rounded-md bg-[#FCE7F3]/70 px-2 py-0.5 text-[11px] font-medium text-[#DB2777]"
+                          className="rounded-md bg-[#E4EFE4]/70 px-2 py-0.5 text-[11px] font-medium text-[#1B571E]"
                         >
                           {p}
                         </span>
@@ -364,7 +364,7 @@ export default function HomePage() {
           </div>
 
           {/* BLOK 1 TERPISAH: Growth Partner (Primary Hierarchy) */}
-          <div className="rounded-3xl border-2 border-[#DB2777]/25 bg-gradient-to-br from-[#FCE7F3] via-[#FDF2F8] to-[#FCE7F3] p-7 shadow-xs sm:p-10">
+          <div className="rounded-3xl border-2 border-[#1B571E]/25 bg-gradient-to-br from-[#EAF3EA] via-[#F2F8F2] to-[#E4EFE4] p-7 shadow-xs sm:p-10">
             <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
               <div className="space-y-4 lg:col-span-7">
                 <h3 className="text-2xl font-bold tracking-tight text-[#1A221B] sm:text-3xl">
@@ -380,7 +380,7 @@ export default function HomePage() {
                   {GROWTH_PARTNER_BLOCK.programs.map((prog) => (
                     <span
                       key={prog}
-                      className="rounded-full border border-[#E2E8E2] bg-[#F8FAF8] px-3 py-1 text-xs font-semibold text-[#DB2777]"
+                      className="rounded-full border border-[#E2E8E2] bg-[#F8FAF8] px-3 py-1 text-xs font-semibold text-[#1B571E]"
                     >
                       {prog}
                     </span>
@@ -388,8 +388,8 @@ export default function HomePage() {
                 </div>
               </div>
 
-              <div className="space-y-5 rounded-2xl border border-[#DB2777]/15 bg-white/75 p-6 backdrop-blur-xs lg:col-span-5">
-                <p className="text-xs font-semibold tracking-wider text-[#DB2777] uppercase">
+              <div className="space-y-5 rounded-2xl border border-[#1B571E]/15 bg-white/75 p-6 backdrop-blur-xs lg:col-span-5">
+                <p className="text-xs font-semibold tracking-wider text-[#1B571E] uppercase">
                   Fokus Pendampingan Growth Partner
                 </p>
                 <ul className="space-y-3">
@@ -398,14 +398,14 @@ export default function HomePage() {
                       key={item}
                       className="flex items-start gap-2.5 text-sm text-[#1A221B]"
                     >
-                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#DB2777]" />
+                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#1B571E]" />
                       <span>{item}</span>
                     </li>
                   ))}
                 </ul>
                 <Link
                   href={GROWTH_PARTNER_BLOCK.ctaHref}
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#DB2777] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#BE185D]"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#1B571E] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#134115]"
                 >
                   {GROWTH_PARTNER_BLOCK.ctaLabel}
                   <ArrowRight className="h-4 w-4" />
@@ -415,7 +415,7 @@ export default function HomePage() {
           </div>
 
           {/* BLOK 2 TERPISAH: Creative Arts Facilitator */}
-          <div className="rounded-3xl border border-[#DB2777]/20 bg-gradient-to-br from-[#FDF2F8] to-[#FCE7F3] p-7 shadow-xs sm:p-10">
+          <div className="rounded-3xl border border-[#1B571E]/20 bg-gradient-to-br from-[#F2F7F2] to-[#E8F2E8] p-7 shadow-xs sm:p-10">
             <div className="grid gap-8 lg:grid-cols-12 lg:items-center">
               <div className="space-y-4 lg:col-span-7">
                 <h3 className="text-2xl font-bold tracking-tight text-[#1A221B] sm:text-3xl">
@@ -431,7 +431,7 @@ export default function HomePage() {
                   {CREATIVE_FACILITATOR_BLOCK.programs.map((prog) => (
                     <span
                       key={prog}
-                      className="rounded-full bg-[#FCE7F3] px-3 py-1 text-xs font-semibold text-[#DB2777]"
+                      className="rounded-full bg-[#E4EFE4] px-3 py-1 text-xs font-semibold text-[#1B571E]"
                     >
                       {prog}
                     </span>
@@ -439,7 +439,7 @@ export default function HomePage() {
                 </div>
               </div>
 
-              <div className="space-y-5 rounded-2xl border border-[#DB2777]/15 bg-white/75 p-6 backdrop-blur-xs lg:col-span-5">
+              <div className="space-y-5 rounded-2xl border border-[#1B571E]/15 bg-white/75 p-6 backdrop-blur-xs lg:col-span-5">
                 <p className="text-xs font-semibold tracking-wider text-[#1A221B] uppercase">
                   Fokus Fasilitasi Kreatif
                 </p>
@@ -449,14 +449,14 @@ export default function HomePage() {
                       key={item}
                       className="flex items-start gap-2.5 text-sm text-[#1A221B]"
                     >
-                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#DB2777]" />
+                      <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#1B571E]" />
                       <span>{item}</span>
                     </li>
                   ))}
                 </ul>
                 <Link
                   href={CREATIVE_FACILITATOR_BLOCK.ctaHref}
-                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-[#DB2777] bg-white px-5 py-3 text-sm font-semibold text-[#DB2777] transition-colors hover:bg-[#FCE7F3]"
+                  className="inline-flex w-full items-center justify-center gap-2 rounded-xl border border-[#1B571E] bg-white px-5 py-3 text-sm font-semibold text-[#1B571E] transition-colors hover:bg-[#E4EFE4]"
                 >
                   {CREATIVE_FACILITATOR_BLOCK.ctaLabel}
                   <ArrowRight className="h-4 w-4" />
@@ -478,7 +478,7 @@ export default function HomePage() {
             </div>
             <Link
               href="/artikel"
-              className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#DB2777] hover:text-[#BE185D]"
+              className="inline-flex items-center gap-1.5 text-sm font-semibold text-[#1B571E] hover:text-[#134115]"
             >
               Baca Seluruh Artikel
               <ArrowRight className="h-4 w-4" />
@@ -490,18 +490,18 @@ export default function HomePage() {
               <Link
                 key={article.slug}
                 href={`/artikel/${article.slug}`}
-                className="group flex flex-col justify-between rounded-2xl border border-[#DB2777]/15 bg-[#FDF2F8] p-6 shadow-xs transition-all hover:border-[#DB2777]/40 hover:bg-[#FADCEB] hover:shadow-sm"
+                className="group flex flex-col justify-between rounded-2xl border border-[#1B571E]/15 bg-[#EFF6EF] p-6 shadow-xs transition-all hover:border-[#1B571E]/40 hover:bg-[#E7F1E8] hover:shadow-sm"
               >
                 <div className="space-y-3">
                   <div className="flex flex-wrap items-center gap-2">
-                    <span className="rounded-full bg-[#FCE7F3] px-3 py-1 text-xs font-semibold text-[#DB2777]">
+                    <span className="rounded-full bg-[#E4EFE4] px-3 py-1 text-xs font-semibold text-[#1B571E]">
                       {article.category}
                     </span>
                     <span className="text-xs text-[#535E55]">
                       {article.readTime}
                     </span>
                   </div>
-                  <h3 className="text-lg font-bold leading-snug text-[#1A221B] transition-colors group-hover:text-[#DB2777]">
+                  <h3 className="text-lg font-bold leading-snug text-[#1A221B] transition-colors group-hover:text-[#1B571E]">
                     {article.title}
                   </h3>
                   <p className="text-sm leading-relaxed text-[#535E55]">
@@ -511,7 +511,7 @@ export default function HomePage() {
 
                 <div className="mt-5 flex items-center justify-between border-t border-[#E2E8E2] pt-4 text-xs text-[#535E55]">
                   <span>{article.author}</span>
-                  <span className="font-semibold text-[#DB2777]">
+                  <span className="font-semibold text-[#1B571E]">
                     Baca Artikel
                   </span>
                 </div>

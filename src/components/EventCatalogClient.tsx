@@ -47,8 +47,8 @@ export function EventCatalogClient() {
                 onClick={() => setSelectedActivity("ALL")}
                 className={`rounded-full border px-4 py-2 text-xs font-semibold transition-colors ${
                   selectedActivity === "ALL"
-                    ? "border-[#DB2777] bg-[#DB2777] text-white"
-                    : "border-[#E2E8E2] bg-[#F8FAF8] text-[#535E55] hover:border-[#DB2777]/40 hover:text-[#1A221B]"
+                    ? "border-[#1B571E] bg-[#1B571E] text-white"
+                    : "border-[#E2E8E2] bg-[#F8FAF8] text-[#535E55] hover:border-[#1B571E]/40 hover:text-[#1A221B]"
                 }`}
               >
                 Semua Kegiatan
@@ -62,8 +62,8 @@ export function EventCatalogClient() {
                     onClick={() => setSelectedActivity(cat.code)}
                     className={`rounded-full border px-4 py-2 text-xs font-semibold transition-colors ${
                       active
-                        ? "border-[#DB2777] bg-[#DB2777] text-white"
-                        : "border-[#E2E8E2] bg-[#F8FAF8] text-[#535E55] hover:border-[#DB2777]/40 hover:text-[#1A221B]"
+                        ? "border-[#1B571E] bg-[#1B571E] text-white"
+                        : "border-[#E2E8E2] bg-[#F8FAF8] text-[#535E55] hover:border-[#1B571E]/40 hover:text-[#1A221B]"
                     }`}
                   >
                     {cat.label}
@@ -84,8 +84,8 @@ export function EventCatalogClient() {
                 onClick={() => setSelectedParticipant("ALL")}
                 className={`rounded-full border px-4 py-2 text-xs font-semibold transition-colors ${
                   selectedParticipant === "ALL"
-                    ? "border-[#DB2777] bg-[#DB2777] text-white"
-                    : "border-[#E2E8E2] bg-[#F8FAF8] text-[#535E55] hover:border-[#DB2777]/40 hover:text-[#1A221B]"
+                    ? "border-[#1B571E] bg-[#1B571E] text-white"
+                    : "border-[#E2E8E2] bg-[#F8FAF8] text-[#535E55] hover:border-[#1B571E]/40 hover:text-[#1A221B]"
                 }`}
               >
                 Semua Peserta
@@ -99,8 +99,8 @@ export function EventCatalogClient() {
                     onClick={() => setSelectedParticipant(participant)}
                     className={`rounded-full border px-4 py-2 text-xs font-semibold transition-colors ${
                       active
-                        ? "border-[#DB2777] bg-[#DB2777] text-white"
-                        : "border-[#E2E8E2] bg-[#F8FAF8] text-[#535E55] hover:border-[#DB2777]/40 hover:text-[#1A221B]"
+                        ? "border-[#1B571E] bg-[#1B571E] text-white"
+                        : "border-[#E2E8E2] bg-[#F8FAF8] text-[#535E55] hover:border-[#1B571E]/40 hover:text-[#1A221B]"
                     }`}
                   >
                     {participant}
@@ -123,7 +123,7 @@ export function EventCatalogClient() {
                 setSelectedActivity("ALL");
                 setSelectedParticipant("ALL");
               }}
-              className="inline-flex items-center gap-1.5 font-semibold text-[#DB2777] hover:text-[#BE185D]"
+              className="inline-flex items-center gap-1.5 font-semibold text-[#1B571E] hover:text-[#134115]"
             >
               <RotateCcw className="h-3.5 w-3.5" />
               Reset Filter
@@ -147,7 +147,7 @@ export function EventCatalogClient() {
               setSelectedActivity("ALL");
               setSelectedParticipant("ALL");
             }}
-            className="mt-4 inline-flex items-center gap-2 rounded-full bg-[#DB2777] px-5 py-2.5 text-xs font-semibold text-white hover:bg-[#BE185D]"
+            className="mt-4 inline-flex items-center gap-2 rounded-full bg-[#1B571E] px-5 py-2.5 text-xs font-semibold text-white hover:bg-[#134115]"
           >
             Tampilkan Semua Event
           </button>
@@ -158,12 +158,12 @@ export function EventCatalogClient() {
             <Link
               key={ev.slug}
               href={`/event/${ev.slug}`}
-              className="group flex flex-col justify-between rounded-2xl border border-[#E2E8E2] bg-white p-6 shadow-xs transition-all hover:-translate-y-0.5 hover:border-[#DB2777]/45 hover:shadow-md"
+              className="group flex flex-col justify-between rounded-2xl border border-[#E2E8E2] bg-white p-6 shadow-xs transition-all hover:-translate-y-0.5 hover:border-[#1B571E]/45 hover:shadow-md"
             >
               <div className="space-y-4">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div className="flex flex-wrap items-center gap-1.5">
-                    <span className="rounded-full bg-[#FCE7F3] px-3 py-1 text-xs font-bold text-[#DB2777]">
+                    <span className="rounded-full bg-[#E4EFE4] px-3 py-1 text-xs font-bold text-[#1B571E]">
                       {ev.activityCategory}
                     </span>
                     <span className="rounded-full bg-[#F0F4F0] px-3 py-1 text-xs font-semibold text-[#1A221B]">
@@ -175,14 +175,14 @@ export function EventCatalogClient() {
                       </span>
                     ) : null}
                   </div>
-                  <span className="inline-flex items-center gap-1 text-xs font-medium text-[#DB2777]">
+                  <span className="inline-flex items-center gap-1 text-xs font-medium text-[#1B571E]">
                     <Video className="h-3.5 w-3.5" />
                     {ev.format}
                   </span>
                 </div>
 
                 <div className="space-y-2">
-                  <h2 className="text-lg font-bold leading-snug text-[#1A221B] transition-colors group-hover:text-[#DB2777]">
+                  <h2 className="text-lg font-bold leading-snug text-[#1A221B] transition-colors group-hover:text-[#1B571E]">
                     {ev.title}
                   </h2>
                   <p className="text-sm leading-relaxed text-[#535E55]">
@@ -193,14 +193,14 @@ export function EventCatalogClient() {
                 {/* Participant Badges [Rev #27] */}
                 <div className="space-y-1.5">
                   <span className="inline-flex items-center gap-1 text-[11px] font-semibold text-[#535E55]">
-                    <Users className="h-3.5 w-3.5 text-[#DB2777]" />
+                    <Users className="h-3.5 w-3.5 text-[#1B571E]" />
                     Kategori Peserta:
                   </span>
                   <div className="flex flex-wrap gap-1.5">
                     {ev.participantCategories.map((participant) => (
                       <span
                         key={participant}
-                        className="rounded-full bg-[#FCE7F3] px-2.5 py-0.5 text-xs font-semibold text-[#DB2777]"
+                        className="rounded-full bg-[#E4EFE4] px-2.5 py-0.5 text-xs font-semibold text-[#1B571E]"
                       >
                         {participant}
                       </span>
@@ -212,11 +212,11 @@ export function EventCatalogClient() {
               <div className="mt-6 space-y-3 border-t border-[#E2E8E2] pt-4">
                 <div className="space-y-1 text-xs text-[#535E55]">
                   <div className="flex items-center gap-2">
-                    <Calendar className="h-3.5 w-3.5 text-[#DB2777]" />
+                    <Calendar className="h-3.5 w-3.5 text-[#1B571E]" />
                     <span>{ev.date}</span>
                   </div>
                   <div className="flex items-center gap-2">
-                    <Clock className="h-3.5 w-3.5 text-[#DB2777]" />
+                    <Clock className="h-3.5 w-3.5 text-[#1B571E]" />
                     <span>{ev.time}</span>
                   </div>
                 </div>
@@ -225,7 +225,7 @@ export function EventCatalogClient() {
                   <span className="text-xs font-medium text-[#535E55]">
                     {ev.priceLabel}
                   </span>
-                  <span className="inline-flex items-center gap-1 text-xs font-bold text-[#DB2777] group-hover:translate-x-0.5 transition-transform">
+                  <span className="inline-flex items-center gap-1 text-xs font-bold text-[#1B571E] group-hover:translate-x-0.5 transition-transform">
                     Detail &amp; Daftar
                     <ArrowRight className="h-3.5 w-3.5" />
                   </span>

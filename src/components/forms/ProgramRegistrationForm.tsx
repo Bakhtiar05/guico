@@ -94,14 +94,14 @@ export function ProgramRegistrationForm({ event }: ProgramRegistrationFormProps)
           <div className="flex flex-wrap items-center justify-center gap-3 pt-2">
             <Link
               href="/event"
-              className="inline-flex items-center gap-2 rounded-xl bg-[#DB2777] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#BE185D]"
+              className="inline-flex items-center gap-2 rounded-xl bg-[#1B571E] px-5 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#134115]"
             >
               Lihat Program Lainnya
               <ArrowRight className="h-4 w-4" />
             </Link>
             <Link
               href="/konsultasi"
-              className="inline-flex items-center gap-2 rounded-xl border border-[#E2E8E2] bg-[#F8FAF8] px-5 py-3 text-sm font-semibold text-[#1A221B] transition-colors hover:border-[#DB2777]/40"
+              className="inline-flex items-center gap-2 rounded-xl border border-[#E2E8E2] bg-[#F8FAF8] px-5 py-3 text-sm font-semibold text-[#1A221B] transition-colors hover:border-[#1B571E]/40"
             >
               Booking Konsultasi
             </Link>
@@ -115,7 +115,7 @@ export function ProgramRegistrationForm({ event }: ProgramRegistrationFormProps)
     <div className="rounded-2xl border border-[#E2E8E2] bg-white p-6 shadow-xs sm:p-8">
       <div className="mb-6 space-y-2 border-b border-[#E2E8E2] pb-5">
         <div className="flex flex-wrap items-center gap-2">
-          <span className="rounded-full bg-[#FCE7F3] px-3 py-1 text-xs font-semibold text-[#DB2777]">
+          <span className="rounded-full bg-[#E4EFE4] px-3 py-1 text-xs font-semibold text-[#1B571E]">
             {event.programType}
           </span>
           <span className="rounded-full bg-[#F0F4F0] px-3 py-1 text-xs font-semibold text-[#1A221B]">
@@ -133,11 +133,11 @@ export function ProgramRegistrationForm({ event }: ProgramRegistrationFormProps)
       {registered ? (
         <div
           role="status"
-          className="space-y-5 rounded-2xl border border-[#DB2777]/25 bg-[#F8FAF8] p-6"
+          className="space-y-5 rounded-2xl border border-[#1B571E]/25 bg-[#F8FAF8] p-6"
         >
           <div className="flex items-start justify-between gap-3">
             <div className="flex items-center gap-3">
-              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#DB2777] text-white">
+              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#1B571E] text-white">
                 <CheckCircle2 className="h-6 w-6" />
               </div>
               <div>
@@ -153,7 +153,7 @@ export function ProgramRegistrationForm({ event }: ProgramRegistrationFormProps)
               type="button"
               onClick={handleReset}
               aria-label="Tutup konfirmasi"
-              className="rounded-lg p-1.5 text-[#535E55] hover:bg-[#FCE7F3] hover:text-[#DB2777]"
+              className="rounded-lg p-1.5 text-[#535E55] hover:bg-[#E4EFE4] hover:text-[#1B571E]"
             >
               <X className="h-4 w-4" />
             </button>
@@ -170,17 +170,17 @@ export function ProgramRegistrationForm({ event }: ProgramRegistrationFormProps)
             </div>
             <div>
               <span className="block font-medium">Program</span>
-              <strong className="text-sm text-[#DB2777]">{event.programType}</strong>
+              <strong className="text-sm text-[#1B571E]">{event.programType}</strong>
             </div>
             <div>
               <span className="block font-medium">Kategori Kegiatan</span>
-              <strong className="text-sm text-[#DB2777]">
+              <strong className="text-sm text-[#1B571E]">
                 {event.activityCategory}
               </strong>
             </div>
             <div>
               <span className="block font-medium">Kategori Peserta</span>
-              <strong className="text-sm text-[#DB2777]">
+              <strong className="text-sm text-[#1B571E]">
                 {registered.participantCategory}
               </strong>
             </div>
@@ -189,7 +189,7 @@ export function ProgramRegistrationForm({ event }: ProgramRegistrationFormProps)
           <button
             type="button"
             onClick={handleReset}
-            className="inline-flex items-center justify-center rounded-xl bg-[#DB2777] px-5 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-[#BE185D]"
+            className="inline-flex items-center justify-center rounded-xl bg-[#1B571E] px-5 py-2.5 text-xs font-semibold text-white transition-colors hover:bg-[#134115]"
           >
             Daftarkan Peserta Lain di Event Ini
           </button>
@@ -202,7 +202,7 @@ export function ProgramRegistrationForm({ event }: ProgramRegistrationFormProps)
                 htmlFor="ev_full_name"
                 className="block text-xs font-semibold text-[#1A221B]"
               >
-                Nama Lengkap Peserta <span className="text-[#DB2777]">*</span>
+                Nama Lengkap Peserta <span className="text-[#1B571E]">*</span>
               </label>
               <input
                 id="ev_full_name"
@@ -211,7 +211,7 @@ export function ProgramRegistrationForm({ event }: ProgramRegistrationFormProps)
                 value={fullName}
                 onChange={(e) => setFullName(e.target.value)}
                 placeholder="Nama lengkap peserta"
-                className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] placeholder:text-[#535E55]/60 focus:border-[#DB2777] focus:ring-2 focus:ring-[#DB2777]/15 focus:outline-none"
+                className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] placeholder:text-[#535E55]/60 focus:border-[#1B571E] focus:ring-2 focus:ring-[#1B571E]/15 focus:outline-none"
               />
             </div>
 
@@ -220,7 +220,7 @@ export function ProgramRegistrationForm({ event }: ProgramRegistrationFormProps)
                 htmlFor="ev_participant"
                 className="block text-xs font-semibold text-[#1A221B]"
               >
-                Kategori Peserta <span className="text-[#DB2777]">*</span>
+                Kategori Peserta <span className="text-[#1B571E]">*</span>
               </label>
               <select
                 id="ev_participant"
@@ -228,7 +228,7 @@ export function ProgramRegistrationForm({ event }: ProgramRegistrationFormProps)
                 onChange={(e) =>
                   setParticipantCategory(e.target.value as ParticipantCategory)
                 }
-                className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] focus:border-[#DB2777] focus:ring-2 focus:ring-[#DB2777]/15 focus:outline-none"
+                className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] focus:border-[#1B571E] focus:ring-2 focus:ring-[#1B571E]/15 focus:outline-none"
               >
                 {PARTICIPANT_CATEGORIES.map((cat) => (
                   <option key={cat} value={cat}>
@@ -243,7 +243,7 @@ export function ProgramRegistrationForm({ event }: ProgramRegistrationFormProps)
                 htmlFor="ev_email"
                 className="block text-xs font-semibold text-[#1A221B]"
               >
-                Email <span className="text-[#DB2777]">*</span>
+                Email <span className="text-[#1B571E]">*</span>
               </label>
               <input
                 id="ev_email"
@@ -252,7 +252,7 @@ export function ProgramRegistrationForm({ event }: ProgramRegistrationFormProps)
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="nama@email.com"
-                className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] placeholder:text-[#535E55]/60 focus:border-[#DB2777] focus:ring-2 focus:ring-[#DB2777]/15 focus:outline-none"
+                className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] placeholder:text-[#535E55]/60 focus:border-[#1B571E] focus:ring-2 focus:ring-[#1B571E]/15 focus:outline-none"
               />
             </div>
 
@@ -261,7 +261,7 @@ export function ProgramRegistrationForm({ event }: ProgramRegistrationFormProps)
                 htmlFor="ev_whatsapp"
                 className="block text-xs font-semibold text-[#1A221B]"
               >
-                Nomor WhatsApp <span className="text-[#DB2777]">*</span>
+                Nomor WhatsApp <span className="text-[#1B571E]">*</span>
               </label>
               <input
                 id="ev_whatsapp"
@@ -270,7 +270,7 @@ export function ProgramRegistrationForm({ event }: ProgramRegistrationFormProps)
                 value={whatsapp}
                 onChange={(e) => setWhatsapp(e.target.value)}
                 placeholder="08xxxxxxxxxx"
-                className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] placeholder:text-[#535E55]/60 focus:border-[#DB2777] focus:ring-2 focus:ring-[#DB2777]/15 focus:outline-none"
+                className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] placeholder:text-[#535E55]/60 focus:border-[#1B571E] focus:ring-2 focus:ring-[#1B571E]/15 focus:outline-none"
               />
             </div>
 
@@ -278,7 +278,7 @@ export function ProgramRegistrationForm({ event }: ProgramRegistrationFormProps)
               <label className="block text-xs font-semibold text-[#1A221B]">
                 Kategori Kegiatan
               </label>
-              <div className="flex h-[42px] items-center rounded-xl border border-[#E2E8E2] bg-[#F8FAF8] px-3.5 text-sm font-semibold text-[#DB2777]">
+              <div className="flex h-[42px] items-center rounded-xl border border-[#E2E8E2] bg-[#F8FAF8] px-3.5 text-sm font-semibold text-[#1B571E]">
                 {event.activityCategory}
               </div>
             </div>
@@ -296,7 +296,7 @@ export function ProgramRegistrationForm({ event }: ProgramRegistrationFormProps)
                 value={institution}
                 onChange={(e) => setInstitution(e.target.value)}
                 placeholder="Contoh: SMAN 3 Yogyakarta"
-                className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] placeholder:text-[#535E55]/60 focus:border-[#DB2777] focus:ring-2 focus:ring-[#DB2777]/15 focus:outline-none"
+                className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] placeholder:text-[#535E55]/60 focus:border-[#1B571E] focus:ring-2 focus:ring-[#1B571E]/15 focus:outline-none"
               />
             </div>
           </div>
@@ -314,7 +314,7 @@ export function ProgramRegistrationForm({ event }: ProgramRegistrationFormProps)
               value={goals}
               onChange={(e) => setGoals(e.target.value)}
               placeholder="Tuliskan harapan atau pertanyaan yang ingin dibahas dalam sesi ini..."
-              className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] placeholder:text-[#535E55]/60 focus:border-[#DB2777] focus:ring-2 focus:ring-[#DB2777]/15 focus:outline-none"
+              className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] placeholder:text-[#535E55]/60 focus:border-[#1B571E] focus:ring-2 focus:ring-[#1B571E]/15 focus:outline-none"
             />
           </div>
 
@@ -326,7 +326,7 @@ export function ProgramRegistrationForm({ event }: ProgramRegistrationFormProps)
                 checked={consentAccepted}
                 onChange={(e) => setConsentAccepted(e.target.checked)}
                 required
-                className="mt-0.5 h-4 w-4 rounded border-[#E2E8E2] accent-[#DB2777]"
+                className="mt-0.5 h-4 w-4 rounded border-[#E2E8E2] accent-[#1B571E]"
               />
               <span className="text-xs leading-relaxed text-[#535E55]">
                 {CONSENT_TEXT_VERBATIM}
@@ -346,7 +346,7 @@ export function ProgramRegistrationForm({ event }: ProgramRegistrationFormProps)
 
           <button
             type="submit"
-            className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#DB2777] px-6 py-3.5 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-[#BE185D]"
+            className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#1B571E] px-6 py-3.5 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-[#134115]"
           >
             <UserPlus className="h-4 w-4" />
             Daftar {event.programType} pada Event Ini

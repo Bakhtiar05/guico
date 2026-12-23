@@ -56,7 +56,7 @@ async function EventDetailContent({
         <div className="mb-8">
           <Link
             href="/event"
-            className="inline-flex items-center gap-2 rounded-full border border-[#E2E8E2] bg-white px-4 py-2 text-xs font-semibold text-[#1A221B] transition-colors hover:border-[#DB2777]/40 hover:text-[#DB2777]"
+            className="inline-flex items-center gap-2 rounded-full border border-[#E2E8E2] bg-white px-4 py-2 text-xs font-semibold text-[#1A221B] transition-colors hover:border-[#1B571E]/40 hover:text-[#1B571E]"
           >
             <ArrowLeft className="h-3.5 w-3.5" />
             Kembali ke Daftar Program &amp; Event
@@ -67,10 +67,10 @@ async function EventDetailContent({
           {/* Badges & Header */}
           <div className="space-y-4">
             <div className="flex flex-wrap items-center gap-2">
-              <span className="rounded-full bg-[#FCE7F3] px-3 py-1 text-xs font-bold text-[#DB2777]">
+              <span className="rounded-full bg-[#E4EFE4] px-3 py-1 text-xs font-bold text-[#1B571E]">
                 {event.activityCategory}
               </span>
-              <span className="rounded-full bg-[#FCE7F3] px-3 py-1 text-xs font-semibold text-[#DB2777]">
+              <span className="rounded-full bg-[#E4EFE4] px-3 py-1 text-xs font-semibold text-[#1B571E]">
                 {event.programType}
               </span>
               <span className="rounded-full bg-[#F0F4F0] px-3 py-1 text-xs font-medium text-[#535E55]">
@@ -95,21 +95,21 @@ async function EventDetailContent({
           {/* Event Metadata Grid */}
           <div className="grid gap-4 rounded-2xl border border-[#E2E8E2] bg-[#F8FAF8] p-5 text-xs sm:grid-cols-2">
             <div className="flex items-start gap-2.5">
-              <Calendar className="mt-0.5 h-4 w-4 shrink-0 text-[#DB2777]" />
+              <Calendar className="mt-0.5 h-4 w-4 shrink-0 text-[#1B571E]" />
               <div>
                 <span className="block text-[#535E55]">Tanggal</span>
                 <strong className="text-sm text-[#1A221B]">{event.date}</strong>
               </div>
             </div>
             <div className="flex items-start gap-2.5">
-              <Clock className="mt-0.5 h-4 w-4 shrink-0 text-[#DB2777]" />
+              <Clock className="mt-0.5 h-4 w-4 shrink-0 text-[#1B571E]" />
               <div>
                 <span className="block text-[#535E55]">Waktu</span>
                 <strong className="text-sm text-[#1A221B]">{event.time}</strong>
               </div>
             </div>
             <div className="flex items-start gap-2.5">
-              <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#DB2777]" />
+              <MapPin className="mt-0.5 h-4 w-4 shrink-0 text-[#1B571E]" />
               <div>
                 <span className="block text-[#535E55]">Media Sesi</span>
                 <strong className="text-sm text-[#1A221B]">
@@ -118,7 +118,7 @@ async function EventDetailContent({
               </div>
             </div>
             <div className="flex items-start gap-2.5">
-              <UserCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#DB2777]" />
+              <UserCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#1B571E]" />
               <div>
                 <span className="block text-[#535E55]">Narasumber</span>
                 <strong className="text-sm text-[#1A221B]">
@@ -135,13 +135,13 @@ async function EventDetailContent({
           <div className="border-t border-[#E2E8E2] pt-5">
             <div className="flex flex-wrap items-center gap-2">
               <span className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#1A221B]">
-                <Users className="h-4 w-4 text-[#DB2777]" />
+                <Users className="h-4 w-4 text-[#1B571E]" />
                 Kategori Peserta:
               </span>
               {event.participantCategories.map((cat) => (
                 <span
                   key={cat}
-                  className="rounded-full bg-[#FCE7F3] px-3 py-1 text-xs font-semibold text-[#DB2777]"
+                  className="rounded-full bg-[#E4EFE4] px-3 py-1 text-xs font-semibold text-[#1B571E]"
                 >
                   {cat}
                 </span>
@@ -170,7 +170,7 @@ async function EventDetailContent({
                   key={point}
                   className="flex items-start gap-2.5 text-sm text-[#1A221B]"
                 >
-                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#DB2777]" />
+                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#1B571E]" />
                   <span>{point}</span>
                 </li>
               ))}
@@ -197,7 +197,7 @@ async function EventDetailContent({
                 </div>
                 <Link
                   href="/event"
-                  className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-[#DB2777] px-5 py-3 text-xs font-semibold text-white transition-colors hover:bg-[#BE185D]"
+                  className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-[#1B571E] px-5 py-3 text-xs font-semibold text-white transition-colors hover:bg-[#134115]"
                 >
                   Lihat Program Lainnya
                   <ArrowRight className="h-4 w-4" />
@@ -206,7 +206,7 @@ async function EventDetailContent({
             ) : (
               <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-center">
                 <div className="space-y-1">
-                  <p className="text-xs font-semibold text-[#DB2777]">
+                  <p className="text-xs font-semibold text-[#1B571E]">
                     {event.quotaInfo} ({event.priceLabel})
                   </p>
                   <h2 className="text-lg font-bold text-[#1A221B]">
@@ -219,7 +219,7 @@ async function EventDetailContent({
                 </div>
                 <Link
                   href={`/event/${event.slug}/daftar`}
-                  className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-[#DB2777] px-6 py-3.5 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-[#BE185D]"
+                  className="inline-flex shrink-0 items-center gap-2 rounded-xl bg-[#1B571E] px-6 py-3.5 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-[#134115]"
                 >
                   <UserPlus className="h-4 w-4" />
                   Daftar Program Ini
