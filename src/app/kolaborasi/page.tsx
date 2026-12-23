@@ -15,7 +15,7 @@ export default function CollaborationPage() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
           <div className="space-y-6 lg:col-span-5">
-            <span className="inline-block rounded-full bg-[#E4EFE4] px-3.5 py-1 text-xs font-semibold text-[#1B571E]">
+            <span className="inline-block rounded-full bg-[#FCE7F3] px-3.5 py-1 text-xs font-semibold text-[#DB2777]">
               Sharing Session
             </span>
 
@@ -37,7 +37,7 @@ export default function CollaborationPage() {
               <ul className="space-y-2.5 text-xs leading-relaxed text-[#535E55]">
                 {MENTAL_HEALTH_THEMES.map((theme) => (
                   <li key={theme} className="flex items-start gap-2.5">
-                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#1B571E]" />
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#DB2777]" />
                     <span className="text-[#1A221B]">{theme}</span>
                   </li>
                 ))}

@@ -21,7 +21,7 @@ function BrandLogo({ onClick }: { onClick?: () => void }) {
       onClick={onClick}
       className="group flex items-center gap-3 focus:outline-none"
     >
-      <div className="relative h-10 w-10 shrink-0 overflow-hidden rounded-xl border border-[#1B571E]/15 bg-[#1B571E] shadow-xs transition-transform duration-200 group-hover:scale-[1.03]">
+      <div className="relative h-10 w-10 shrink-0 overflow-hidden rounded-xl border border-[#DB2777]/15 bg-[#DB2777] shadow-xs transition-transform duration-200 group-hover:scale-[1.03]">
         <Image
           src="/images/guico-logo-mark.jpg"
           alt="Logo Guico Learning and Development Center"
@@ -68,7 +68,7 @@ function NavbarInteractive() {
                 href={item.href}
                 className={`rounded-full px-4 py-2 text-sm font-medium transition-colors ${
                   isActive
-                    ? "bg-[#E4EFE4] font-semibold text-[#1B571E]"
+                    ? "bg-[#FCE7F3] font-semibold text-[#DB2777]"
                     : "text-[#535E55] hover:bg-[#F0F4F0] hover:text-[#1A221B]"
                 }`}
               >
@@ -82,7 +82,7 @@ function NavbarInteractive() {
         <div className="hidden items-center gap-3 md:flex">
           <Link
             href="/konsultasi"
-            className="inline-flex items-center gap-2 rounded-full bg-[#1B571E] px-5 py-2.5 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-[#134115]"
+            className="inline-flex items-center gap-2 rounded-full bg-[#DB2777] px-5 py-2.5 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-[#BE185D]"
           >
             <CalendarCheck2 className="h-4 w-4" />
             Booking Konsultasi
@@ -117,7 +117,7 @@ function NavbarInteractive() {
                   onClick={() => setMobileOpen(false)}
                   className={`rounded-xl px-4 py-2.5 text-sm font-medium transition-colors ${
                     isActive
-                      ? "bg-[#E4EFE4] font-semibold text-[#1B571E]"
+                      ? "bg-[#FCE7F3] font-semibold text-[#DB2777]"
                       : "text-[#535E55] hover:bg-[#F0F4F0] hover:text-[#1A221B]"
                   }`}
                 >
@@ -129,7 +129,7 @@ function NavbarInteractive() {
               <Link
                 href="/konsultasi"
                 onClick={() => setMobileOpen(false)}
-                className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#1B571E] px-4 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#134115]"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#DB2777] px-4 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#BE185D]"
               >
                 <CalendarCheck2 className="h-4 w-4" />
                 Booking Konsultasi
@@ -161,7 +161,7 @@ function NavbarFallback() {
         <div className="hidden items-center gap-3 md:flex">
           <Link
             href="/konsultasi"
-            className="inline-flex items-center gap-2 rounded-full bg-[#1B571E] px-5 py-2.5 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-[#134115]"
+            className="inline-flex items-center gap-2 rounded-full bg-[#DB2777] px-5 py-2.5 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-[#BE185D]"
           >
             <CalendarCheck2 className="h-4 w-4" />
             Booking Konsultasi

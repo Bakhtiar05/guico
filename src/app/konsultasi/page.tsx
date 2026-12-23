@@ -15,7 +15,7 @@ export default function ConsultationPage() {
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         <div className="grid gap-10 lg:grid-cols-12 lg:items-start">
           <div className="space-y-6 lg:col-span-5">
-            <span className="inline-block rounded-full bg-[#E4EFE4] px-3.5 py-1 text-xs font-semibold text-[#1B571E]">
+            <span className="inline-block rounded-full bg-[#FCE7F3] px-3.5 py-1 text-xs font-semibold text-[#DB2777]">
               Layanan Konsultasi Harian
             </span>
 
@@ -32,7 +32,7 @@ export default function ConsultationPage() {
 
             <div className="space-y-4 rounded-2xl border border-[#E2E8E2] bg-white p-6 text-xs leading-relaxed text-[#535E55]">
               <div className="flex items-start gap-3">
-                <CalendarClock className="mt-0.5 h-4 w-4 shrink-0 text-[#1B571E]" />
+                <CalendarClock className="mt-0.5 h-4 w-4 shrink-0 text-[#DB2777]" />
                 <p>
                   <strong className="text-[#1A221B]">Tersedia Setiap Hari:</strong>{" "}
                   Pilih tanggal dan rentang waktu sesi yang paling nyaman bagi
@@ -40,7 +40,7 @@ export default function ConsultationPage() {
                 </p>
               </div>
               <div className="flex items-start gap-3">
-                <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#1B571E]" />
+                <ShieldCheck className="mt-0.5 h-4 w-4 shrink-0 text-[#DB2777]" />
                 <p>
                   <strong className="text-[#1A221B]">
                     Etika dan Rujukan Jelas:
@@ -49,7 +49,7 @@ export default function ConsultationPage() {
                   ke psikolog mitra.{" "}
                   <Link
                     href="/tentang-kami#etika-dan-rujukan"
-                    className="font-semibold text-[#1B571E] underline hover:text-[#134115]"
+                    className="font-semibold text-[#DB2777] underline hover:text-[#BE185D]"
                   >
                     Pelajari di Tentang Kami
                   </Link>

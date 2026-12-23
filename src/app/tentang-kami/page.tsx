@@ -33,7 +33,7 @@ export default function TentangKamiPage() {
       <section className="border-b border-[#E2E8E2] py-16 sm:py-20">
         <div className="mx-auto grid max-w-7xl items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
           <div className="space-y-5 lg:col-span-7">
-            <p className="inline-block rounded-full bg-[#E4EFE4] px-3.5 py-1 text-xs font-semibold text-[#1B571E]">
+            <p className="inline-block rounded-full bg-[#FCE7F3] px-3.5 py-1 text-xs font-semibold text-[#DB2777]">
               Profil Institusional &amp; Tata Kelola
             </p>
             <h1 className="text-3xl font-bold tracking-tight text-[#1A221B] sm:text-5xl">
@@ -51,19 +51,19 @@ export default function TentangKamiPage() {
             <div className="flex flex-wrap gap-2.5 pt-2">
               <a
                 href="#batas-profesi"
-                className="rounded-full border border-[#E2E8E2] bg-white px-4 py-2 text-xs font-semibold text-[#1A221B] transition-colors hover:border-[#1B571E]/40 hover:text-[#1B571E]"
+                className="rounded-full border border-[#E2E8E2] bg-white px-4 py-2 text-xs font-semibold text-[#1A221B] transition-colors hover:border-[#DB2777]/40 hover:text-[#DB2777]"
               >
                 Batas Profesi
               </a>
               <a
                 href="#standar-komunikasi"
-                className="rounded-full border border-[#E2E8E2] bg-white px-4 py-2 text-xs font-semibold text-[#1A221B] transition-colors hover:border-[#1B571E]/40 hover:text-[#1B571E]"
+                className="rounded-full border border-[#E2E8E2] bg-white px-4 py-2 text-xs font-semibold text-[#1A221B] transition-colors hover:border-[#DB2777]/40 hover:text-[#DB2777]"
               >
                 Standar Komunikasi
               </a>
               <a
                 href="#etika-dan-rujukan"
-                className="rounded-full border border-[#E2E8E2] bg-white px-4 py-2 text-xs font-semibold text-[#1A221B] transition-colors hover:border-[#1B571E]/40 hover:text-[#1B571E]"
+                className="rounded-full border border-[#E2E8E2] bg-white px-4 py-2 text-xs font-semibold text-[#1A221B] transition-colors hover:border-[#DB2777]/40 hover:text-[#DB2777]"
               >
                 Etika dan Rujukan
               </a>
@@ -90,7 +90,7 @@ export default function TentangKamiPage() {
       <section className="border-b border-[#E2E8E2] bg-[#F0F4F0] py-16 sm:py-20">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-2xl space-y-2">
-            <p className="text-xs font-semibold tracking-wider text-[#1B571E] uppercase">
+            <p className="text-xs font-semibold tracking-wider text-[#DB2777] uppercase">
               Fondasi Layanan
             </p>
             <h2 className="text-3xl font-bold tracking-tight text-[#1A221B]">
@@ -104,7 +104,7 @@ export default function TentangKamiPage() {
                 key={val.title}
                 className="rounded-2xl border border-[#E2E8E2] bg-white p-6 shadow-xs"
               >
-                <span className="inline-block rounded-full bg-[#E4EFE4] px-3 py-1 text-xs font-semibold text-[#1B571E]">
+                <span className="inline-block rounded-full bg-[#FCE7F3] px-3 py-1 text-xs font-semibold text-[#DB2777]">
                   {val.subtitle}
                 </span>
                 <h3 className="mt-4 text-lg font-bold text-[#1A221B]">
@@ -126,7 +126,7 @@ export default function TentangKamiPage() {
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl space-y-2.5">
-            <p className="text-xs font-semibold tracking-wider text-[#1B571E] uppercase">
+            <p className="text-xs font-semibold tracking-wider text-[#DB2777] uppercase">
               Kejelasan Wewenang Layanan
             </p>
             <h2 className="text-3xl font-bold tracking-tight text-[#1A221B] sm:text-4xl">
@@ -138,8 +138,8 @@ export default function TentangKamiPage() {
           </div>
 
           <div className="mt-10 grid gap-6 lg:grid-cols-2">
-            <div className="rounded-2xl border border-[#1B571E]/30 bg-white p-7 shadow-xs">
-              <div className="inline-flex items-center gap-2 rounded-full bg-[#E4EFE4] px-3 py-1 text-xs font-semibold text-[#1B571E]">
+            <div className="rounded-2xl border border-[#DB2777]/30 bg-white p-7 shadow-xs">
+              <div className="inline-flex items-center gap-2 rounded-full bg-[#FCE7F3] px-3 py-1 text-xs font-semibold text-[#DB2777]">
                 <ShieldCheck className="h-4 w-4" />
                 <span>Cakupan Resmi</span>
               </div>
@@ -152,7 +152,7 @@ export default function TentangKamiPage() {
                     key={item}
                     className="flex items-start gap-3 text-sm leading-relaxed text-[#1A221B]"
                   >
-                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#1B571E]" />
+                    <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-[#DB2777]" />
                     <span>{item}</span>
                   </li>
                 ))}
@@ -161,7 +161,7 @@ export default function TentangKamiPage() {
 
             <div className="rounded-2xl border border-[#E2E8E2] bg-white p-7 shadow-xs">
               <div className="inline-flex items-center gap-2 rounded-full bg-[#F0F4F0] px-3 py-1 text-xs font-semibold text-[#535E55]">
-                <ShieldAlert className="h-4 w-4 text-[#1B571E]" />
+                <ShieldAlert className="h-4 w-4 text-[#DB2777]" />
                 <span>Jalur Rujukan Mitra</span>
               </div>
               <h3 className="mt-4 text-xl font-bold text-[#1A221B]">
@@ -195,7 +195,7 @@ export default function TentangKamiPage() {
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl space-y-2.5">
-            <p className="text-xs font-semibold tracking-wider text-[#1B571E] uppercase">
+            <p className="text-xs font-semibold tracking-wider text-[#DB2777] uppercase">
               Transparansi &amp; Empati
             </p>
             <h2 className="text-3xl font-bold tracking-tight text-[#1A221B] sm:text-4xl">
@@ -206,9 +206,9 @@ export default function TentangKamiPage() {
             </p>
           </div>
 
-          <div className="mt-8 rounded-2xl border border-[#1B571E]/30 bg-white p-7 shadow-xs">
+          <div className="mt-8 rounded-2xl border border-[#DB2777]/30 bg-white p-7 shadow-xs">
             <div className="flex items-start gap-4">
-              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#E4EFE4] text-[#1B571E]">
+              <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#FCE7F3] text-[#DB2777]">
                 <MessageCircleHeart className="h-5 w-5" />
               </div>
               <div className="space-y-2">
@@ -247,7 +247,7 @@ export default function TentangKamiPage() {
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl space-y-2.5">
-            <p className="text-xs font-semibold tracking-wider text-[#1B571E] uppercase">
+            <p className="text-xs font-semibold tracking-wider text-[#DB2777] uppercase">
               Keamanan Klien &amp; Mitra Klinis
             </p>
             <h2 className="text-3xl font-bold tracking-tight text-[#1A221B] sm:text-4xl">
@@ -264,7 +264,7 @@ export default function TentangKamiPage() {
                 key={step.stage}
                 className="rounded-2xl border border-[#E2E8E2] bg-white p-6 shadow-xs"
               >
-                <span className="inline-block rounded-full bg-[#E4EFE4] px-3 py-1 text-xs font-semibold text-[#1B571E]">
+                <span className="inline-block rounded-full bg-[#FCE7F3] px-3 py-1 text-xs font-semibold text-[#DB2777]">
                   Tahap Penanganan Etis
                 </span>
                 <h3 className="mt-3 text-lg font-bold text-[#1A221B]">
@@ -291,17 +291,17 @@ export default function TentangKamiPage() {
             <div className="flex flex-wrap gap-3">
               <Link
                 href="/konsultasi"
-                className="inline-flex items-center gap-2 rounded-full bg-[#1B571E] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#134115]"
+                className="inline-flex items-center gap-2 rounded-full bg-[#DB2777] px-6 py-3 text-sm font-semibold text-white transition-colors hover:bg-[#BE185D]"
               >
                 <CalendarCheck2 className="h-4 w-4" />
                 Booking Konsultasi
               </Link>
               <Link
                 href="/event"
-                className="inline-flex items-center gap-2 rounded-full border border-[#E2E8E2] bg-[#F8FAF8] px-6 py-3 text-sm font-semibold text-[#1A221B] transition-colors hover:border-[#1B571E]/40"
+                className="inline-flex items-center gap-2 rounded-full border border-[#E2E8E2] bg-[#F8FAF8] px-6 py-3 text-sm font-semibold text-[#1A221B] transition-colors hover:border-[#DB2777]/40"
               >
                 Lihat Event
-                <ArrowRight className="h-4 w-4 text-[#1B571E]" />
+                <ArrowRight className="h-4 w-4 text-[#DB2777]" />
               </Link>
             </div>
           </div>

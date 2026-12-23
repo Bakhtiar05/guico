@@ -5,9 +5,9 @@
   --bg-canvas: #F8FAF8;
   --bg-subtle: #F0F4F0;
   --bg-surface: #FFFFFF;
-  --brand-green: #1B571E;
-  --brand-green-hover: #134115;
-  --brand-green-soft: #E4EFE4;
+  --brand-green: #DB2777;
+  --brand-green-hover: #BE185D;
+  --brand-green-soft: #FCE7F3;
   --text-primary: #1A221B;
   --text-secondary: #535E55;
   --border-subtle: #E2E8E2;
@@ -18,14 +18,14 @@
   --bg-card: #FFFFFF;
   --ink-primary: #1A221B;
   --ink-secondary: #535E55;
-  --sage: #1B571E;
-  --sage-dark: #134115;
-  --sage-soft: #E4EFE4;
-  --terracotta: #1B571E;
-  --terracotta-dark: #134115;
-  --terracotta-soft: #E4EFE4;
-  --ochre: #1B571E;
-  --ochre-soft: #E4EFE4;
+  --sage: #DB2777;
+  --sage-dark: #BE185D;
+  --sage-soft: #FCE7F3;
+  --terracotta: #DB2777;
+  --terracotta-dark: #BE185D;
+  --terracotta-soft: #FCE7F3;
+  --ochre: #DB2777;
+  --ochre-soft: #FCE7F3;
   --border-warm: #E2E8E2;
 }
 
@@ -82,7 +82,7 @@ h6 {
 }
 
 ::selection {
-  background-color: #E4EFE4;
+  background-color: #FCE7F3;
   color: #1A221B;
 }
 

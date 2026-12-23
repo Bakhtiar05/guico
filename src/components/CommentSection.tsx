@@ -59,7 +59,7 @@ export function CommentSection() {
           {/* Left Intro & Comment Input Card */}
           <div className="space-y-6 lg:col-span-5">
             <div className="space-y-2.5">
-              <p className="text-xs font-semibold tracking-wider text-[#1B571E] uppercase">
+              <p className="text-xs font-semibold tracking-wider text-[#DB2777] uppercase">
                 Ruang Apresiasi &amp; Masukan Pengunjung
               </p>
               <h2
@@ -84,7 +84,7 @@ export function CommentSection() {
                   htmlFor="comment_author_name"
                   className="block text-xs font-semibold text-[#1A221B]"
                 >
-                  Nama <span className="text-[#1B571E]">*</span>
+                  Nama <span className="text-[#DB2777]">*</span>
                 </label>
                 <input
                   id="comment_author_name"
@@ -96,7 +96,7 @@ export function CommentSection() {
                     if (error) setError(null);
                   }}
                   placeholder="Masukkan nama Anda"
-                  className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] placeholder:text-[#535E55]/60 focus:border-[#1B571E] focus:ring-2 focus:ring-[#1B571E]/15 focus:outline-none"
+                  className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] placeholder:text-[#535E55]/60 focus:border-[#DB2777] focus:ring-2 focus:ring-[#DB2777]/15 focus:outline-none"
                 />
               </div>
 
@@ -105,7 +105,7 @@ export function CommentSection() {
                   htmlFor="comment_body_text"
                   className="block text-xs font-semibold text-[#1A221B]"
                 >
-                  Komentar <span className="text-[#1B571E]">*</span>
+                  Komentar <span className="text-[#DB2777]">*</span>
                 </label>
                 <textarea
                   id="comment_body_text"
@@ -117,7 +117,7 @@ export function CommentSection() {
                     if (error) setError(null);
                   }}
                   placeholder="Tulis komentar atau kesan Anda di sini..."
-                  className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] placeholder:text-[#535E55]/60 focus:border-[#1B571E] focus:ring-2 focus:ring-[#1B571E]/15 focus:outline-none"
+                  className="w-full rounded-xl border border-[#E2E8E2] bg-white px-3.5 py-2.5 text-sm text-[#1A221B] placeholder:text-[#535E55]/60 focus:border-[#DB2777] focus:ring-2 focus:ring-[#DB2777]/15 focus:outline-none"
                 />
               </div>
 
@@ -134,7 +134,7 @@ export function CommentSection() {
               {notification ? (
                 <div
                   role="status"
-                  className="flex items-center justify-between gap-2 rounded-xl border border-[#1B571E]/25 bg-[#E4EFE4] px-3.5 py-2.5 text-xs font-medium text-[#1B571E]"
+                  className="flex items-center justify-between gap-2 rounded-xl border border-[#DB2777]/25 bg-[#FCE7F3] px-3.5 py-2.5 text-xs font-medium text-[#DB2777]"
                 >
                   <span className="inline-flex items-center gap-2">
                     <CheckCircle2 className="h-4 w-4 shrink-0" />
@@ -143,7 +143,7 @@ export function CommentSection() {
                   <button
                     type="button"
                     onClick={() => setNotification(null)}
-                    className="text-[11px] font-semibold underline hover:text-[#134115]"
+                    className="text-[11px] font-semibold underline hover:text-[#BE185D]"
                   >
                     Tutup
                   </button>
@@ -152,7 +152,7 @@ export function CommentSection() {
 
               <button
                 type="submit"
-                className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#1B571E] px-5 py-3 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-[#134115]"
+                className="inline-flex w-full items-center justify-center gap-2 rounded-xl bg-[#DB2777] px-5 py-3 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-[#BE185D]"
               >
                 <Send className="h-4 w-4" />
                 Kirim Komentar
@@ -164,10 +164,10 @@ export function CommentSection() {
           <div className="space-y-4 lg:col-span-7">
             <div className="flex items-center justify-between">
               <div className="inline-flex items-center gap-2 text-sm font-semibold text-[#1A221B]">
-                <MessageSquareText className="h-4 w-4 text-[#1B571E]" />
+                <MessageSquareText className="h-4 w-4 text-[#DB2777]" />
                 <span>Daftar Komentar ({comments.length})</span>
               </div>
-              <span className="rounded-full bg-[#E4EFE4] px-3 py-1 text-xs font-semibold text-[#1B571E]">
+              <span className="rounded-full bg-[#FCE7F3] px-3 py-1 text-xs font-semibold text-[#DB2777]">
                 Diskusi Terbuka
               </span>
             </div>
@@ -176,12 +176,12 @@ export function CommentSection() {
               {comments.map((item) => (
                 <article
                   key={item.id}
-                  className="rounded-2xl border border-[#E2E8E2] bg-white p-5 shadow-xs transition-colors hover:border-[#1B571E]/30"
+                  className="rounded-2xl border border-[#E2E8E2] bg-white p-5 shadow-xs transition-colors hover:border-[#DB2777]/30"
                 >
                   <div className="flex items-start gap-3.5">
                     <div
                       aria-hidden="true"
-                      className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#E4EFE4] text-xs font-bold text-[#1B571E]"
+                      className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-[#FCE7F3] text-xs font-bold text-[#DB2777]"
                     >
                       {item.initials}
                     </div>
@@ -193,7 +193,7 @@ export function CommentSection() {
                         <span
                           className={`rounded-full px-2.5 py-0.5 text-[11px] font-medium ${
                             item.timestamp === "Baru saja"
-                              ? "bg-[#E4EFE4] font-semibold text-[#1B571E]"
+                              ? "bg-[#FCE7F3] font-semibold text-[#DB2777]"
                               : "bg-[#F0F4F0] text-[#535E55]"
                           }`}
                         >
