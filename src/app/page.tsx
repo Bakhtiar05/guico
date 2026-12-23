@@ -185,13 +185,6 @@ export default function HomePage() {
                 Daftar Program Sekarang
                 <ArrowRight className="h-4 w-4" />
               </Link>
-              <Link
-                href="/konsultasi"
-                className="inline-flex items-center gap-2 rounded-full bg-white px-6 py-3.5 text-sm font-semibold text-[#1A221B] shadow-sm ring-1 ring-[#E2E8E2] transition-all duration-300 hover:-translate-y-0.5 hover:bg-[#F0F4F0]/60 hover:shadow-md hover:ring-[#DB2777]/25"
-              >
-                <CalendarCheck2 className="h-4 w-4 text-[#DB2777]" />
-                Booking Konsultasi
-              </Link>
             </div>
           </div>
 
