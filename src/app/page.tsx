@@ -271,15 +271,27 @@ export default function HomePage() {
         className="border-b border-[#E2E8E2] bg-[#F0F4F0] py-20"
       >
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <div className="mb-10 max-w-2xl space-y-2.5">
-            <h2 className="text-3xl font-bold tracking-tight text-[#1A221B] sm:text-4xl">
-              Program Utama untuk Potensi, Karir, dan Kesejahteraan
-            </h2>
-            <p className="text-sm leading-relaxed text-[#535E55] sm:text-base">
-              Creative Program dan Development Program tersedia melalui halaman
-              Event, sedangkan Growth Session dan Sharing Session memiliki
-              formulir pengajuan masing-masing.
-            </p>
+          <div className="mb-10 flex flex-col justify-between gap-6 sm:flex-row sm:items-end">
+            <div className="max-w-2xl space-y-3">
+              <span className="inline-flex items-center rounded-full bg-[#E4EFE4] px-3.5 py-1 text-xs font-semibold text-[#1B571E]">
+                Program Utama Guico
+              </span>
+              <h2 className="text-3xl font-bold tracking-tight text-[#1A221B] sm:text-4xl">
+                Program Utama untuk Potensi, Karir, dan Kesejahteraan
+              </h2>
+              <p className="text-sm leading-relaxed text-[#535E55] sm:text-base">
+                Creative Program dan Development Program tersedia melalui halaman
+                Event, sedangkan Growth Session dan Sharing Session memiliki
+                formulir pengajuan masing-masing.
+              </p>
+            </div>
+            <Link
+              href="/event"
+              className="inline-flex shrink-0 items-center justify-center gap-2 rounded-full bg-[#1B571E] px-6 py-3 text-sm font-semibold text-white shadow-xs transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#134115]"
+            >
+              Lihat Semua Program
+              <ArrowRight className="h-4 w-4" />
+            </Link>
           </div>
 
           <ProgramShowcase />
